@@ -37,6 +37,11 @@ The main workflow is plan-first:
 4. Ask Codex to implement the approved plan.
 5. When finished, Codex moves the plan to `recruiter-workspace/plans/completed/`.
 
+Outlook setup notes and the final handoff checklist live in:
+
+- [recruiter-workspace/docs/outlook-integration.md](recruiter-workspace/docs/outlook-integration.md)
+- [recruiter-workspace/to-dos/outlook-final-setup.md](recruiter-workspace/to-dos/outlook-final-setup.md)
+
 ## Useful Commands
 
 ```bash

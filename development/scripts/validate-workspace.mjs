@@ -15,10 +15,14 @@ const requiredFiles = [
   `${recruiterWorkspace}/docs/codex-workflow.md`,
   `${recruiterWorkspace}/docs/setup-mac.md`,
   `${recruiterWorkspace}/docs/plan-workflow.md`,
+  `${recruiterWorkspace}/docs/outlook-integration.md`,
   `${recruiterWorkspace}/templates/plan.md`,
   `${recruiterWorkspace}/templates/candidate-note.md`,
   `${recruiterWorkspace}/templates/follow-up-plan.md`,
-  `${recruiterWorkspace}/templates/intake-notes.md`
+  `${recruiterWorkspace}/templates/intake-notes.md`,
+  `${recruiterWorkspace}/templates/outlook-email-draft.md`,
+  `${recruiterWorkspace}/templates/outlook-calendar-event.md`,
+  `${recruiterWorkspace}/to-dos/outlook-final-setup.md`
 ];
 
 const requiredDirectories = [
@@ -28,6 +32,7 @@ const requiredDirectories = [
   `${recruiterWorkspace}/agents`,
   `${recruiterWorkspace}/docs`,
   `${recruiterWorkspace}/templates`,
+  `${recruiterWorkspace}/to-dos`,
   `${recruiterWorkspace}/plans/active`,
   `${recruiterWorkspace}/plans/completed`
 ];
@@ -100,8 +105,8 @@ for (const directoryPath of forbiddenDirectories) {
 const agentsDir = path.join(root, recruiterWorkspace, "agents");
 const agentFiles = (await readdir(agentsDir)).filter((fileName) => fileName.endsWith(".md"));
 
-if (agentFiles.length < 6) {
-  failures.push("Expected at least 6 recruiting agent files.");
+if (agentFiles.length < 7) {
+  failures.push("Expected at least 7 recruiting agent files.");
 }
 
 for (const fileName of agentFiles) {
@@ -137,6 +142,20 @@ const planWorkflow = await readWorkspaceFile(`${recruiterWorkspace}/docs/plan-wo
 for (const phrase of ["plans/active", "plans/completed", "best agent", "review and commit"]) {
   if (!planWorkflow.toLowerCase().includes(phrase)) {
     failures.push(`docs/plan-workflow.md should mention "${phrase}".`);
+  }
+}
+
+const outlookGuide = await readWorkspaceFile(`${recruiterWorkspace}/docs/outlook-integration.md`);
+for (const phrase of ["microsoft graph", "delegated", "mail.send", "review before sending"]) {
+  if (!outlookGuide.toLowerCase().includes(phrase)) {
+    failures.push(`docs/outlook-integration.md should mention "${phrase}".`);
+  }
+}
+
+const outlookTodos = await readWorkspaceFile(`${recruiterWorkspace}/to-dos/outlook-final-setup.md`);
+for (const phrase of ["microsoft graph app", "codex", "do not store client secrets"]) {
+  if (!outlookTodos.toLowerCase().includes(phrase)) {
+    failures.push(`to-dos/outlook-final-setup.md should mention "${phrase}".`);
   }
 }
 

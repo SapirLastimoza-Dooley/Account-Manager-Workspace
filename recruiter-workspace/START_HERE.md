@@ -28,6 +28,8 @@ Open Codex and ask for help in plain English. Useful first requests:
 The reusable agents live in `agents/`. Templates live in `templates/`. Privacy rules live in
 `docs/privacy.md`. The `development/` folder is for maintenance and can usually be ignored.
 
+Outlook setup tasks live in `to-dos/outlook-final-setup.md`.
+
 ## Plan First
 
 For any real task, ask Codex to create a plan first. Codex should save the plan in
