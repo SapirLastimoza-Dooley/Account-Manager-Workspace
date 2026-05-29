@@ -9,14 +9,30 @@ for a plan.
 2. Codex chooses the best agent from `recruiter-workspace/agents/`.
 3. Codex creates a new Markdown file in `recruiter-workspace/plans/active/`.
 4. The recruiter reviews the plan and edits or approves it.
-5. Codex implements the approved plan.
-6. Codex updates the plan with progress, decisions, and completion notes.
-7. Codex moves the finished plan to `recruiter-workspace/plans/completed/`.
-8. If the work needs recruiter input or follow-up, Codex creates a handoff file in
+5. Codex records the test-first check that should fail or be missing before the change.
+6. Codex implements the approved plan.
+7. Codex updates the plan with progress, decisions, and completion notes.
+8. Codex moves the finished plan to `recruiter-workspace/plans/completed/`.
+9. If the work needs recruiter input or follow-up, Codex creates a handoff file in
    `recruiter-workspace/to-dos/`.
-9. Codex runs `npm run check`.
-10. Codex summarizes the final output in plain English.
-11. Codex asks the recruiter to review and commit the changes if everything looks good.
+10. Codex runs `npm run check`.
+11. Codex summarizes the final output in plain English.
+12. Codex asks the recruiter to review and commit the changes if everything looks good.
+
+## Test-Driven Development
+
+All meaningful repo work should follow test-driven development.
+
+Before implementation, Codex should name the failing or missing check that proves the work is
+needed. For code or validation changes, that usually means adding or running a test that fails
+first. For documentation-only workflow changes, that means writing the expected behavior in the
+approved plan first, then adding or running the closest validation that can confirm the structure.
+
+Every completed plan should record:
+
+- The test, check, or written expectation used before implementation
+- Whether that check failed, was missing, or needed to be added
+- The final `npm run check` result
 
 ## Automatic Plans
 

@@ -30,6 +30,16 @@ Sensitive details to avoid or remove:
 
 1.
 
+## Test-First Check
+
+Expected failing or missing check:
+
+-
+
+How this will be verified after implementation:
+
+-
+
 ## Review Notes
 
 Changes requested before implementation:

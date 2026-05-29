@@ -88,6 +88,7 @@ const expectedHandoffTemplateSections = [
   "## When This Is Done"
 ];
 const privacyTerms = ["protected characteristics", "compensation history", "candidate data"];
+const tddTerms = ["test-driven development", "failing test", "npm run check"];
 
 const failures = [];
 
@@ -158,10 +159,22 @@ for (const term of privacyTerms) {
   }
 }
 
+for (const term of tddTerms) {
+  if (!guardrails.toLowerCase().includes(term)) {
+    failures.push(`AGENTS.md should mention "${term}".`);
+  }
+}
+
 const planTemplate = await readWorkspaceFile(`${recruiterWorkspace}/templates/plan.md`);
 for (const section of expectedPlanTemplateSections) {
   if (!planTemplate.includes(section)) {
     failures.push(`${recruiterWorkspace}/templates/plan.md is missing ${section}.`);
+  }
+}
+
+for (const phrase of ["## Test-First Check", "Expected failing or missing check:"]) {
+  if (!planTemplate.includes(phrase)) {
+    failures.push(`${recruiterWorkspace}/templates/plan.md is missing ${phrase}.`);
   }
 }
 
@@ -176,6 +189,12 @@ for (const phrase of [
   "handoff",
   "review and commit"
 ]) {
+  if (!planWorkflow.toLowerCase().includes(phrase)) {
+    failures.push(`docs/plan-workflow.md should mention "${phrase}".`);
+  }
+}
+
+for (const phrase of ["test-driven development", "failing or missing check", "npm run check"]) {
   if (!planWorkflow.toLowerCase().includes(phrase)) {
     failures.push(`docs/plan-workflow.md should mention "${phrase}".`);
   }

@@ -30,6 +30,10 @@ responses should feel calm, practical, and easy to act on.
 ## Engineering Guardrails
 
 - Before editing, inspect the relevant files and follow existing patterns.
+- Follow test-driven development for all meaningful repo work: identify or add the failing test,
+  missing check, or expected validation before implementing the change.
+- For documentation-only work, treat the first check as the written expectation in the approved
+  plan, then update or run the closest validation that can confirm the structure.
 - Keep changes small and understandable.
 - Run `npm run check` after meaningful code changes.
 - Do not commit unless the user explicitly asks.
@@ -47,6 +51,8 @@ responses should feel calm, practical, and easy to act on.
 - Use `recruiter-workspace/templates/plan.md` as the structure for every new plan.
 - Set new plans to `Status: Draft`.
 - Do not implement a draft plan until the user reviews and approves it.
+- Before implementation, record the test-first check in the plan, including the failing test,
+  missing check, or validation that will prove the work is complete.
 - If the user edits the plan, update the plan file before implementing.
 - During implementation, keep the plan file updated with progress and decisions.
 - When the plan is finished, move the plan file from `recruiter-workspace/plans/active/` to
