@@ -16,10 +16,12 @@ const requiredFiles = [
   `${recruiterWorkspace}/docs/setup-mac.md`,
   `${recruiterWorkspace}/docs/plan-workflow.md`,
   `${recruiterWorkspace}/docs/outlook-integration.md`,
+  `${recruiterWorkspace}/docs/teams-integration.md`,
   `${recruiterWorkspace}/docs/bullhorn-integration.md`,
   `${recruiterWorkspace}/docs/linkedin-integration.md`,
   `${recruiterWorkspace}/docs/sourcewhale-integration.md`,
   `${recruiterWorkspace}/docs/google-drive-integration.md`,
+  `${recruiterWorkspace}/agents/teams-assistant.md`,
   `${recruiterWorkspace}/agents/linkedin-assistant.md`,
   `${recruiterWorkspace}/agents/sourcewhale-assistant.md`,
   `${recruiterWorkspace}/agents/google-drive-assistant.md`,
@@ -29,6 +31,9 @@ const requiredFiles = [
   `${recruiterWorkspace}/templates/intake-notes.md`,
   `${recruiterWorkspace}/templates/outlook-email-draft.md`,
   `${recruiterWorkspace}/templates/outlook-calendar-event.md`,
+  `${recruiterWorkspace}/templates/teams-message-draft.md`,
+  `${recruiterWorkspace}/templates/teams-meeting-prep.md`,
+  `${recruiterWorkspace}/templates/teams-collaboration-note.md`,
   `${recruiterWorkspace}/templates/bullhorn-candidate-note.md`,
   `${recruiterWorkspace}/templates/bullhorn-record-update.md`,
   `${recruiterWorkspace}/templates/linkedin-outreach-draft.md`,
@@ -46,6 +51,7 @@ const requiredFiles = [
   `${recruiterWorkspace}/templates/google-drive-share-update.md`,
   `${recruiterWorkspace}/templates/to-do-handoff.md`,
   `${recruiterWorkspace}/to-dos/outlook-final-setup.md`,
+  `${recruiterWorkspace}/to-dos/teams-final-setup.md`,
   `${recruiterWorkspace}/to-dos/bullhorn-final-setup.md`,
   `${recruiterWorkspace}/to-dos/linkedin-final-setup.md`,
   `${recruiterWorkspace}/to-dos/sourcewhale-final-setup.md`,
@@ -242,6 +248,33 @@ const outlookTodos = await readWorkspaceFile(`${recruiterWorkspace}/to-dos/outlo
 for (const phrase of ["microsoft graph app", "codex", "do not store client secrets"]) {
   if (!outlookTodos.toLowerCase().includes(phrase)) {
     failures.push(`to-dos/outlook-final-setup.md should mention "${phrase}".`);
+  }
+}
+
+const teamsGuide = await readWorkspaceFile(`${recruiterWorkspace}/docs/teams-integration.md`);
+for (const phrase of [
+  "microsoft graph",
+  "delegated",
+  "online meetings",
+  "chatmessage.send",
+  "channelmessage.send",
+  "review before sending"
+]) {
+  if (!teamsGuide.toLowerCase().includes(phrase)) {
+    failures.push(`docs/teams-integration.md should mention "${phrase}".`);
+  }
+}
+
+const teamsTodos = await readWorkspaceFile(`${recruiterWorkspace}/to-dos/teams-final-setup.md`);
+for (const phrase of [
+  "microsoft graph app",
+  "do not store client secrets",
+  "onlinemeetings.readwrite",
+  "chatmessage.send",
+  "channelmessage.send"
+]) {
+  if (!teamsTodos.toLowerCase().includes(phrase)) {
+    failures.push(`to-dos/teams-final-setup.md should mention "${phrase}".`);
   }
 }
 

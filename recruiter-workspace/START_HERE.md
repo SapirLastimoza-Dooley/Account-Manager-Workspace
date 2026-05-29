@@ -30,6 +30,8 @@ The reusable agents live in `agents/`. Templates live in `templates/`. Privacy r
 
 Outlook setup tasks live in `to-dos/outlook-final-setup.md`.
 
+Microsoft Teams setup tasks live in `to-dos/teams-final-setup.md`.
+
 Bullhorn setup tasks live in `to-dos/bullhorn-final-setup.md`.
 
 LinkedIn setup tasks live in `to-dos/linkedin-final-setup.md`.

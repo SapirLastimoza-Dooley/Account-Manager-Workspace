@@ -18,6 +18,7 @@ Useful folders:
 Integration guides:
 
 - [docs/outlook-integration.md](docs/outlook-integration.md)
+- [docs/teams-integration.md](docs/teams-integration.md)
 - [docs/bullhorn-integration.md](docs/bullhorn-integration.md)
 - [docs/linkedin-integration.md](docs/linkedin-integration.md)
 - [docs/sourcewhale-integration.md](docs/sourcewhale-integration.md)
