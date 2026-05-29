@@ -8,6 +8,11 @@ Requested By:
 
 Selected Agent:
 
+## Plain-English Request Summary
+
+Write a short summary of the request so this plan works as standalone Markdown. Assume the reviewer
+may open it from the ChatGPT app and may not have the full Codex thread in front of them.
+
 ## Goal
 
 What should this plan accomplish?

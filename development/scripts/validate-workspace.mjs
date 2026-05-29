@@ -96,6 +96,11 @@ const expectedHandoffTemplateSections = [
 ];
 const privacyTerms = ["protected characteristics", "compensation history", "candidate data"];
 const tddTerms = ["test-driven development", "failing test", "npm run check"];
+const chatGptReadablePlanTerms = [
+  "chatgpt app",
+  "standalone markdown",
+  "plain-english request summary"
+];
 
 const failures = [];
 
@@ -185,6 +190,12 @@ for (const phrase of ["## Test-First Check", "Expected failing or missing check:
   }
 }
 
+for (const phrase of chatGptReadablePlanTerms) {
+  if (!planTemplate.toLowerCase().includes(phrase)) {
+    failures.push(`${recruiterWorkspace}/templates/plan.md should mention "${phrase}".`);
+  }
+}
+
 const planWorkflow = await readWorkspaceFile(`${recruiterWorkspace}/docs/plan-workflow.md`);
 for (const phrase of [
   "actionable request",
@@ -202,6 +213,12 @@ for (const phrase of [
 }
 
 for (const phrase of ["test-driven development", "failing or missing check", "npm run check"]) {
+  if (!planWorkflow.toLowerCase().includes(phrase)) {
+    failures.push(`docs/plan-workflow.md should mention "${phrase}".`);
+  }
+}
+
+for (const phrase of chatGptReadablePlanTerms) {
   if (!planWorkflow.toLowerCase().includes(phrase)) {
     failures.push(`docs/plan-workflow.md should mention "${phrase}".`);
   }

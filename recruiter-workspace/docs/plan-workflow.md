@@ -19,6 +19,16 @@ for a plan.
 11. Codex summarizes the final output in plain English.
 12. Codex asks the recruiter to review and commit the changes if everything looks good.
 
+## ChatGPT App Readability
+
+Some Codex chats may start from the ChatGPT app instead of this local workspace thread. Every plan
+should work as standalone Markdown so the reviewer can understand it without hunting through prior
+messages.
+
+Each plan should include a plain-English request summary near the top. Keep file paths, agent names,
+approval needs, and checks readable as normal text, not only as local editor links or thread-only
+context.
+
 ## Test-Driven Development
 
 All meaningful repo work should follow test-driven development.
