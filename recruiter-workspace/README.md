@@ -21,5 +21,6 @@ Integration guides:
 - [docs/bullhorn-integration.md](docs/bullhorn-integration.md)
 - [docs/linkedin-integration.md](docs/linkedin-integration.md)
 - [docs/sourcewhale-integration.md](docs/sourcewhale-integration.md)
+- [docs/google-drive-integration.md](docs/google-drive-integration.md)
 
 The `development/` folder at the repo root is for maintenance and validation.

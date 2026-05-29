@@ -19,8 +19,10 @@ const requiredFiles = [
   `${recruiterWorkspace}/docs/bullhorn-integration.md`,
   `${recruiterWorkspace}/docs/linkedin-integration.md`,
   `${recruiterWorkspace}/docs/sourcewhale-integration.md`,
+  `${recruiterWorkspace}/docs/google-drive-integration.md`,
   `${recruiterWorkspace}/agents/linkedin-assistant.md`,
   `${recruiterWorkspace}/agents/sourcewhale-assistant.md`,
+  `${recruiterWorkspace}/agents/google-drive-assistant.md`,
   `${recruiterWorkspace}/templates/plan.md`,
   `${recruiterWorkspace}/templates/candidate-note.md`,
   `${recruiterWorkspace}/templates/follow-up-plan.md`,
@@ -38,11 +40,16 @@ const requiredFiles = [
   `${recruiterWorkspace}/templates/sourcewhale-follow-up-review.md`,
   `${recruiterWorkspace}/templates/sourcewhale-outreach-draft.md`,
   `${recruiterWorkspace}/templates/sourcewhale-sync-update.md`,
+  `${recruiterWorkspace}/templates/google-drive-folder-plan.md`,
+  `${recruiterWorkspace}/templates/google-drive-file-summary.md`,
+  `${recruiterWorkspace}/templates/google-drive-handoff.md`,
+  `${recruiterWorkspace}/templates/google-drive-share-update.md`,
   `${recruiterWorkspace}/templates/to-do-handoff.md`,
   `${recruiterWorkspace}/to-dos/outlook-final-setup.md`,
   `${recruiterWorkspace}/to-dos/bullhorn-final-setup.md`,
   `${recruiterWorkspace}/to-dos/linkedin-final-setup.md`,
-  `${recruiterWorkspace}/to-dos/sourcewhale-final-setup.md`
+  `${recruiterWorkspace}/to-dos/sourcewhale-final-setup.md`,
+  `${recruiterWorkspace}/to-dos/google-drive-final-setup.md`
 ];
 
 const requiredDirectories = [
@@ -289,6 +296,35 @@ for (const phrase of [
 ]) {
   if (!sourcewhaleTodos.toLowerCase().includes(phrase)) {
     failures.push(`to-dos/sourcewhale-final-setup.md should mention "${phrase}".`);
+  }
+}
+
+const googleDriveGuide = await readWorkspaceFile(
+  `${recruiterWorkspace}/docs/google-drive-integration.md`
+);
+for (const phrase of [
+  "review-first",
+  "oauth 2.0",
+  "least-privilege scopes",
+  "should not make files public",
+  "permissions"
+]) {
+  if (!googleDriveGuide.toLowerCase().includes(phrase)) {
+    failures.push(`docs/google-drive-integration.md should mention "${phrase}".`);
+  }
+}
+
+const googleDriveTodos = await readWorkspaceFile(
+  `${recruiterWorkspace}/to-dos/google-drive-final-setup.md`
+);
+for (const phrase of [
+  "google cloud project",
+  "do not store client secrets",
+  "oauth consent",
+  "folder structure"
+]) {
+  if (!googleDriveTodos.toLowerCase().includes(phrase)) {
+    failures.push(`to-dos/google-drive-final-setup.md should mention "${phrase}".`);
   }
 }
 

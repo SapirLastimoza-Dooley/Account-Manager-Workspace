@@ -57,6 +57,11 @@ SourceWhale setup notes and the final handoff checklist live in:
 - [recruiter-workspace/docs/sourcewhale-integration.md](recruiter-workspace/docs/sourcewhale-integration.md)
 - [recruiter-workspace/to-dos/sourcewhale-final-setup.md](recruiter-workspace/to-dos/sourcewhale-final-setup.md)
 
+Google Drive setup notes and the final handoff checklist live in:
+
+- [recruiter-workspace/docs/google-drive-integration.md](recruiter-workspace/docs/google-drive-integration.md)
+- [recruiter-workspace/to-dos/google-drive-final-setup.md](recruiter-workspace/to-dos/google-drive-final-setup.md)
+
 ## Useful Commands
 
 ```bash
