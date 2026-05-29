@@ -16,14 +16,18 @@ const requiredFiles = [
   `${recruiterWorkspace}/docs/setup-mac.md`,
   `${recruiterWorkspace}/docs/plan-workflow.md`,
   `${recruiterWorkspace}/docs/outlook-integration.md`,
+  `${recruiterWorkspace}/docs/bullhorn-integration.md`,
   `${recruiterWorkspace}/templates/plan.md`,
   `${recruiterWorkspace}/templates/candidate-note.md`,
   `${recruiterWorkspace}/templates/follow-up-plan.md`,
   `${recruiterWorkspace}/templates/intake-notes.md`,
   `${recruiterWorkspace}/templates/outlook-email-draft.md`,
   `${recruiterWorkspace}/templates/outlook-calendar-event.md`,
+  `${recruiterWorkspace}/templates/bullhorn-candidate-note.md`,
+  `${recruiterWorkspace}/templates/bullhorn-record-update.md`,
   `${recruiterWorkspace}/templates/to-do-handoff.md`,
-  `${recruiterWorkspace}/to-dos/outlook-final-setup.md`
+  `${recruiterWorkspace}/to-dos/outlook-final-setup.md`,
+  `${recruiterWorkspace}/to-dos/bullhorn-final-setup.md`
 ];
 
 const requiredDirectories = [
@@ -180,6 +184,22 @@ const outlookTodos = await readWorkspaceFile(`${recruiterWorkspace}/to-dos/outlo
 for (const phrase of ["microsoft graph app", "codex", "do not store client secrets"]) {
   if (!outlookTodos.toLowerCase().includes(phrase)) {
     failures.push(`to-dos/outlook-final-setup.md should mention "${phrase}".`);
+  }
+}
+
+const bullhornGuide = await readWorkspaceFile(`${recruiterWorkspace}/docs/bullhorn-integration.md`);
+for (const phrase of ["oauth 2.0", "bhresttoken", "review before", "bullhorn rest api"]) {
+  if (!bullhornGuide.toLowerCase().includes(phrase)) {
+    failures.push(`docs/bullhorn-integration.md should mention "${phrase}".`);
+  }
+}
+
+const bullhornTodos = await readWorkspaceFile(
+  `${recruiterWorkspace}/to-dos/bullhorn-final-setup.md`
+);
+for (const phrase of ["bullhorn rest api", "do not store client secrets", "bhresttoken"]) {
+  if (!bullhornTodos.toLowerCase().includes(phrase)) {
+    failures.push(`to-dos/bullhorn-final-setup.md should mention "${phrase}".`);
   }
 }
 

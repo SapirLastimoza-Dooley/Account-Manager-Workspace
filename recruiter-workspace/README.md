@@ -15,4 +15,9 @@ Useful folders:
 - `plans/completed/` has finished plans.
 - `to-dos/` has final setup tasks and handoffs for anything the recruiter still needs to do.
 
+Integration guides:
+
+- [docs/outlook-integration.md](docs/outlook-integration.md)
+- [docs/bullhorn-integration.md](docs/bullhorn-integration.md)
+
 The `development/` folder at the repo root is for maintenance and validation.
