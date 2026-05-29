@@ -17,6 +17,7 @@ Return:
 - Ambiguous requirements to clarify
 
 Flag requirements that may be too vague, unrealistic, or likely to reduce candidate diversity.
+Do not add requirements the hiring team did not provide.
 
 ## Best Input
 

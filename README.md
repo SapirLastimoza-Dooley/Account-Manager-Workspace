@@ -1,13 +1,14 @@
 # Victoria Recruiting Workspace
 
-A small, friendly workspace for helping a tech recruiter organize candidates, outreach,
-follow-ups, and reusable recruiting prompts.
+This is a Codex-first workspace for helping a tech recruiter organize candidates, draft
+communications, prepare screens, and manage follow-ups without needing to code.
 
 ## Why This Shape
 
-- Runs on Windows and macOS through Node.js and a browser.
-- Starts as a local app, so there is no account setup or hosting decision yet.
-- Uses TypeScript, tests, linting, formatting, and pre-commit checks from day one.
+- The primary interface is Codex inside VS Code.
+- The repo stores guardrails, reusable recruiting agents, workflow docs, and templates.
+- There is no web app to run or maintain.
+- Lightweight tests check that the workspace stays complete and safe to use.
 
 ## Getting Started
 
@@ -15,36 +16,30 @@ If you are opening this project for the first time, start here:
 
 - [START_HERE.md](START_HERE.md)
 
-Install Node.js 20 or newer, then run:
+Install Node.js 20 or newer, then run this once:
 
 ```bash
 npm install
-npm run dev
 ```
 
-Open the local URL Vite prints in the terminal.
+Most daily work should happen by asking Codex to use the files in `agents/`, `docs/`, and
+`templates/`.
 
 ## Useful Commands
 
 ```bash
-npm run dev
 npm run test
-npm run lint
 npm run check
-npm run build
 npm run format
 ```
 
 ## Project Structure
 
 ```text
-src/
-  app/            App shell and page composition
-  components/     Reusable UI components
-  data/           Starter data and prompt templates
-  features/       Recruiting-specific logic
-  styles/         Global styles
-  test/           Test helpers
+agents/       Reusable Codex recruiting agents
+docs/         Plain-English operating guides and guardrails
+templates/    Copyable templates for recurring recruiting work
+scripts/      Workspace validation checks
 ```
 
 ## Pre-Commit Hooks

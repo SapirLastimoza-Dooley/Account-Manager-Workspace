@@ -1,7 +1,7 @@
 # Start Here
 
-This project is a browser app for keeping recruiting work organized. You do not need to know
-how to code to run it or ask Codex for help with it.
+This project is a Codex workspace for keeping recruiting work organized. You do not need to
+know how to code to use it.
 
 ## One-Time Setup
 
@@ -16,16 +16,17 @@ how to code to run it or ask Codex for help with it.
 npm install
 ```
 
-## Open The App
+## How To Use It
 
-Run:
+Open Codex and ask for help in plain English. Useful first requests:
 
-```bash
-npm run dev
-```
+- "Use the outreach writer agent to draft a message."
+- "Use the screen prep agent to make questions for this candidate summary."
+- "Turn these notes into a follow-up plan."
+- "Check the workspace and tell me if anything is broken."
 
-Then open the local web address shown in the terminal. It usually starts with
-`http://localhost:5173`.
+The reusable agents live in `agents/`. Templates live in `templates/`. Privacy rules live in
+`docs/privacy.md`.
 
 ## Before Asking Codex To Change The App
 
@@ -44,9 +45,7 @@ anything the candidate did not expect to be shared with an AI tool.
 These commands are safe to run any time:
 
 ```bash
-npm run dev
 npm run test
-npm run lint
 npm run check
 ```
 
@@ -54,10 +53,4 @@ If something looks scary, stop and ask Codex: "Explain what this means before do
 
 ## When You Are Done
 
-To stop the app, click the terminal and press:
-
-```text
-Control + C
-```
-
-On Mac, the key still says `control` for this terminal shortcut.
+There is no app server to stop. Close VS Code when you are finished.
