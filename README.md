@@ -1,6 +1,6 @@
-# Victoria Account Manager Workspace
+# Client Relationship and Recruiting Workspace
 
-This is a Codex-first workspace for helping an account manager organize client notes, draft
+This is a Codex-first workspace for helping an account manager organize client relationships, draft
 communications, manage client follow-ups, and handle recruiting work without needing to code.
 
 ## Where To Start
