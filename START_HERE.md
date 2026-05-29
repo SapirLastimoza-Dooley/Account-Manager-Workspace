@@ -20,13 +20,19 @@ npm install
 
 Open Codex and ask for help in plain English. Useful first requests:
 
-- "Use the outreach writer agent to draft a message."
-- "Use the screen prep agent to make questions for this candidate summary."
-- "Turn these notes into a follow-up plan."
+- "Create a plan for drafting candidate outreach."
+- "Create a plan for preparing a recruiter screen."
+- "Create a plan for organizing these candidate notes."
 - "Check the workspace and tell me if anything is broken."
 
 The reusable agents live in `agents/`. Templates live in `templates/`. Privacy rules live in
 `docs/privacy.md`.
+
+## Plan First
+
+For any real task, ask Codex to create a plan first. Codex should save the plan in
+`plans/active/`, wait for you to review it, then implement it only after you approve. When the
+work is done, Codex should move the plan to `plans/completed/`.
 
 ## Before Asking Codex To Change The App
 

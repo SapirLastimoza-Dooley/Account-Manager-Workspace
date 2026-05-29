@@ -1,0 +1,58 @@
+# Plan Title
+
+Status: Draft
+
+Created:
+
+Requested By:
+
+Selected Agent:
+
+## Goal
+
+What should this plan accomplish?
+
+## Why This Agent
+
+Why is the selected agent the best fit?
+
+## Inputs Needed
+
+-
+
+## Privacy Check
+
+Sensitive details to avoid or remove:
+
+-
+
+## Proposed Steps
+
+1.
+
+## Review Notes
+
+Changes requested before implementation:
+
+-
+
+## Implementation Log
+
+-
+
+## Completion Checklist
+
+- [ ] Plan reviewed and approved
+- [ ] Work implemented
+- [ ] `npm run check` passed
+- [ ] Plan moved to `plans/completed/`
+- [ ] Final summary shared with reviewer
+- [ ] Reviewer asked to review and commit if everything looks good
+
+## Outcome
+
+What changed, and what should happen next?
+
+## Final Summary For Reviewer
+
+Short plain-English summary to share after completion:

@@ -25,6 +25,14 @@ npm install
 Most daily work should happen by asking Codex to use the files in `agents/`, `docs/`, and
 `templates/`.
 
+The main workflow is plan-first:
+
+1. Ask Codex to create a plan.
+2. Codex chooses the best agent and writes a new plan in `plans/active/`.
+3. Review or edit the plan.
+4. Ask Codex to implement the approved plan.
+5. When finished, Codex moves the plan to `plans/completed/`.
+
 ## Useful Commands
 
 ```bash
@@ -38,6 +46,7 @@ npm run format
 ```text
 agents/       Reusable Codex recruiting agents
 docs/         Plain-English operating guides and guardrails
+plans/        Active and completed plan files
 templates/    Copyable templates for recurring recruiting work
 scripts/      Workspace validation checks
 ```

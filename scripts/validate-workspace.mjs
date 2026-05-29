@@ -10,10 +10,14 @@ const requiredFiles = [
   "docs/privacy.md",
   "docs/codex-workflow.md",
   "docs/setup-mac.md",
+  "docs/plan-workflow.md",
+  "templates/plan.md",
   "templates/candidate-note.md",
   "templates/follow-up-plan.md",
   "templates/intake-notes.md"
 ];
+
+const requiredDirectories = ["agents", "docs", "templates", "plans/active", "plans/completed"];
 
 const forbiddenFiles = [
   "index.html",
@@ -26,6 +30,15 @@ const forbiddenFiles = [
 ];
 
 const expectedAgentSections = ["# ", "## Prompt", "## Best Input"];
+const expectedPlanTemplateSections = [
+  "Status: Draft",
+  "Selected Agent:",
+  "## Goal",
+  "## Privacy Check",
+  "## Proposed Steps",
+  "## Completion Checklist",
+  "## Final Summary For Reviewer"
+];
 const privacyTerms = ["protected characteristics", "compensation history", "candidate data"];
 
 const failures = [];
@@ -39,6 +52,14 @@ for (const filePath of requiredFiles) {
     await readWorkspaceFile(filePath);
   } catch {
     failures.push(`Missing required file: ${filePath}`);
+  }
+}
+
+for (const directoryPath of requiredDirectories) {
+  try {
+    await readdir(path.join(root, directoryPath));
+  } catch {
+    failures.push(`Missing required directory: ${directoryPath}`);
   }
 }
 
@@ -77,6 +98,20 @@ const guardrails = await readWorkspaceFile("AGENTS.md");
 for (const term of privacyTerms) {
   if (!guardrails.toLowerCase().includes(term)) {
     failures.push(`AGENTS.md should mention "${term}".`);
+  }
+}
+
+const planTemplate = await readWorkspaceFile("templates/plan.md");
+for (const section of expectedPlanTemplateSections) {
+  if (!planTemplate.includes(section)) {
+    failures.push(`templates/plan.md is missing ${section}.`);
+  }
+}
+
+const planWorkflow = await readWorkspaceFile("docs/plan-workflow.md");
+for (const phrase of ["plans/active", "plans/completed", "best agent", "review and commit"]) {
+  if (!planWorkflow.toLowerCase().includes(phrase)) {
+    failures.push(`docs/plan-workflow.md should mention "${phrase}".`);
   }
 }
 
