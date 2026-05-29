@@ -47,7 +47,15 @@ act on.
 
 ## Plan Workflow
 
-- For every actionable user request, create a new Markdown plan file in
+- Require a draft plan only for implementations of new features, new workflows, or meaningful
+  changes to workspace behavior.
+- Do not require a draft plan when the request can be completed by using existing tooling or
+  existing workspace materials, such as running checks, finding files, summarizing existing docs,
+  drafting from existing templates, or using an already documented connector without changing the
+  workspace itself.
+- For no-plan existing-tooling requests, proceed directly, keep the work easy to follow, and
+  summarize the result in plain English.
+- When a draft plan is required, create a new Markdown plan file in
   `recruiter-workspace/plans/active/`, even if the user does not ask for a plan.
 - Name plan files with the date and a short slug, such as `2026-05-29-follow-up-workflow.md`.
 - Choose the best matching agent from `recruiter-workspace/agents/` and name that agent in the

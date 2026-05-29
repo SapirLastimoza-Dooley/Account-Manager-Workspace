@@ -1,11 +1,15 @@
 # Plan Workflow
 
-Use this workflow for every actionable request. The account manager does not need to remember to
-ask for a plan.
+Use this workflow when Codex will implement a new feature, create a new workflow, or make a
+meaningful change to workspace behavior. The account manager does not need to remember to ask for a
+plan when that kind of work is needed.
+
+Do not require a draft plan when Codex is only using existing tooling or existing workspace
+materials. Routine requests should stay lightweight.
 
 ## How It Works
 
-1. The account manager asks Codex to do something.
+1. The account manager asks Codex to implement a new feature or workflow.
 2. Codex chooses the best agent from `recruiter-workspace/agents/`.
 3. Codex creates a new Markdown file in `recruiter-workspace/plans/active/`.
 4. The account manager reviews the plan and edits or approves it.
@@ -18,6 +22,30 @@ ask for a plan.
 10. Codex runs `npm run check`.
 11. Codex summarizes the final output in plain English.
 12. Codex asks the account manager to review and commit the changes if everything looks good.
+
+## When A Draft Plan Is Required
+
+Create a draft plan for requests that add or change workspace capability, including:
+
+- New features
+- New prompts, templates, or agents
+- New documented workflows
+- Changes to validation, guardrails, or account-manager-facing instructions
+- Meaningful repo changes that need a test-first check
+
+## When Existing Tooling Is Enough
+
+Do not create a draft plan for routine requests that can be handled with existing tooling or
+existing workspace materials, including:
+
+- Running checks or reading command output
+- Finding, opening, or summarizing existing files
+- Drafting from an existing template without changing the template
+- Using an already documented connector or agent workflow
+- Organizing information into an existing note, handoff, or summary format
+
+For these requests, Codex should proceed directly, protect sensitive information, and summarize the
+result in plain English.
 
 ## ChatGPT App Readability
 
@@ -44,17 +72,17 @@ Every completed plan should record:
 - Whether that check failed, was missing, or needed to be added
 - The final `npm run check` result
 
-## Automatic Plans
+## Automatic Draft Plans
 
-Codex should create a plan for any actionable request, even if the account manager does not use the
-word "plan."
+Codex should create a plan for new feature or workflow implementation, even if the account manager
+does not use the word "plan."
 
 Examples:
 
-- "Draft a follow-up email."
-- "Organize these notes."
 - "Add a new prompt."
 - "Set up Outlook."
+- "Create a new follow-up workflow."
+- "Change how plan approvals work."
 
 ## Plan File Naming
 

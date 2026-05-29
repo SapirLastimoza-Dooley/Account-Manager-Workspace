@@ -227,8 +227,10 @@ for (const phrase of chatGptReadablePlanTerms) {
 
 const planWorkflow = await readWorkspaceFile(`${recruiterWorkspace}/docs/plan-workflow.md`);
 for (const phrase of [
-  "actionable request",
-  "even if the account manager does not",
+  "new feature",
+  "existing tooling",
+  "routine requests",
+  "automatic draft plans",
   "plans/active",
   "plans/completed",
   "best agent",
