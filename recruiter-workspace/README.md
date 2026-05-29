@@ -19,5 +19,6 @@ Integration guides:
 
 - [docs/outlook-integration.md](docs/outlook-integration.md)
 - [docs/bullhorn-integration.md](docs/bullhorn-integration.md)
+- [docs/linkedin-integration.md](docs/linkedin-integration.md)
 
 The `development/` folder at the repo root is for maintenance and validation.

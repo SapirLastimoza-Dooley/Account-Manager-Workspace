@@ -17,6 +17,8 @@ const requiredFiles = [
   `${recruiterWorkspace}/docs/plan-workflow.md`,
   `${recruiterWorkspace}/docs/outlook-integration.md`,
   `${recruiterWorkspace}/docs/bullhorn-integration.md`,
+  `${recruiterWorkspace}/docs/linkedin-integration.md`,
+  `${recruiterWorkspace}/agents/linkedin-assistant.md`,
   `${recruiterWorkspace}/templates/plan.md`,
   `${recruiterWorkspace}/templates/candidate-note.md`,
   `${recruiterWorkspace}/templates/follow-up-plan.md`,
@@ -25,9 +27,14 @@ const requiredFiles = [
   `${recruiterWorkspace}/templates/outlook-calendar-event.md`,
   `${recruiterWorkspace}/templates/bullhorn-candidate-note.md`,
   `${recruiterWorkspace}/templates/bullhorn-record-update.md`,
+  `${recruiterWorkspace}/templates/linkedin-outreach-draft.md`,
+  `${recruiterWorkspace}/templates/linkedin-profile-note.md`,
+  `${recruiterWorkspace}/templates/linkedin-sourcing-search.md`,
+  `${recruiterWorkspace}/templates/linkedin-sync-update.md`,
   `${recruiterWorkspace}/templates/to-do-handoff.md`,
   `${recruiterWorkspace}/to-dos/outlook-final-setup.md`,
-  `${recruiterWorkspace}/to-dos/bullhorn-final-setup.md`
+  `${recruiterWorkspace}/to-dos/bullhorn-final-setup.md`,
+  `${recruiterWorkspace}/to-dos/linkedin-final-setup.md`
 ];
 
 const requiredDirectories = [
@@ -200,6 +207,32 @@ const bullhornTodos = await readWorkspaceFile(
 for (const phrase of ["bullhorn rest api", "do not store client secrets", "bhresttoken"]) {
   if (!bullhornTodos.toLowerCase().includes(phrase)) {
     failures.push(`to-dos/bullhorn-final-setup.md should mention "${phrase}".`);
+  }
+}
+
+const linkedinGuide = await readWorkspaceFile(`${recruiterWorkspace}/docs/linkedin-integration.md`);
+for (const phrase of [
+  "oauth 2.0",
+  "openid connect",
+  "recruiter system connect",
+  "review-first",
+  "should not scrape"
+]) {
+  if (!linkedinGuide.toLowerCase().includes(phrase)) {
+    failures.push(`docs/linkedin-integration.md should mention "${phrase}".`);
+  }
+}
+
+const linkedinTodos = await readWorkspaceFile(
+  `${recruiterWorkspace}/to-dos/linkedin-final-setup.md`
+);
+for (const phrase of [
+  "linkedin talent solutions",
+  "do not store client secrets",
+  "openid connect"
+]) {
+  if (!linkedinTodos.toLowerCase().includes(phrase)) {
+    failures.push(`to-dos/linkedin-final-setup.md should mention "${phrase}".`);
   }
 }
 

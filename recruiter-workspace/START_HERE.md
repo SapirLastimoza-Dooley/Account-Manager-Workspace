@@ -32,6 +32,8 @@ Outlook setup tasks live in `to-dos/outlook-final-setup.md`.
 
 Bullhorn setup tasks live in `to-dos/bullhorn-final-setup.md`.
 
+LinkedIn setup tasks live in `to-dos/linkedin-final-setup.md`.
+
 ## Plan First
 
 For any real task, Codex should create a plan first, even if you do not ask for one. Codex should

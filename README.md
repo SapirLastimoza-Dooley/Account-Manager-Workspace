@@ -47,6 +47,11 @@ Bullhorn setup notes and the final handoff checklist live in:
 - [recruiter-workspace/docs/bullhorn-integration.md](recruiter-workspace/docs/bullhorn-integration.md)
 - [recruiter-workspace/to-dos/bullhorn-final-setup.md](recruiter-workspace/to-dos/bullhorn-final-setup.md)
 
+LinkedIn setup notes and the final handoff checklist live in:
+
+- [recruiter-workspace/docs/linkedin-integration.md](recruiter-workspace/docs/linkedin-integration.md)
+- [recruiter-workspace/to-dos/linkedin-final-setup.md](recruiter-workspace/to-dos/linkedin-final-setup.md)
+
 ## Useful Commands
 
 ```bash
