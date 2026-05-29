@@ -52,6 +52,11 @@ LinkedIn setup notes and the final handoff checklist live in:
 - [recruiter-workspace/docs/linkedin-integration.md](recruiter-workspace/docs/linkedin-integration.md)
 - [recruiter-workspace/to-dos/linkedin-final-setup.md](recruiter-workspace/to-dos/linkedin-final-setup.md)
 
+SourceWhale setup notes and the final handoff checklist live in:
+
+- [recruiter-workspace/docs/sourcewhale-integration.md](recruiter-workspace/docs/sourcewhale-integration.md)
+- [recruiter-workspace/to-dos/sourcewhale-final-setup.md](recruiter-workspace/to-dos/sourcewhale-final-setup.md)
+
 ## Useful Commands
 
 ```bash

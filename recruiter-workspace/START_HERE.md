@@ -34,6 +34,8 @@ Bullhorn setup tasks live in `to-dos/bullhorn-final-setup.md`.
 
 LinkedIn setup tasks live in `to-dos/linkedin-final-setup.md`.
 
+SourceWhale setup tasks live in `to-dos/sourcewhale-final-setup.md`.
+
 ## Plan First
 
 For any real task, Codex should create a plan first, even if you do not ask for one. Codex should

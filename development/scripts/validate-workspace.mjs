@@ -18,7 +18,9 @@ const requiredFiles = [
   `${recruiterWorkspace}/docs/outlook-integration.md`,
   `${recruiterWorkspace}/docs/bullhorn-integration.md`,
   `${recruiterWorkspace}/docs/linkedin-integration.md`,
+  `${recruiterWorkspace}/docs/sourcewhale-integration.md`,
   `${recruiterWorkspace}/agents/linkedin-assistant.md`,
+  `${recruiterWorkspace}/agents/sourcewhale-assistant.md`,
   `${recruiterWorkspace}/templates/plan.md`,
   `${recruiterWorkspace}/templates/candidate-note.md`,
   `${recruiterWorkspace}/templates/follow-up-plan.md`,
@@ -31,10 +33,16 @@ const requiredFiles = [
   `${recruiterWorkspace}/templates/linkedin-profile-note.md`,
   `${recruiterWorkspace}/templates/linkedin-sourcing-search.md`,
   `${recruiterWorkspace}/templates/linkedin-sync-update.md`,
+  `${recruiterWorkspace}/templates/sourcewhale-campaign-plan.md`,
+  `${recruiterWorkspace}/templates/sourcewhale-candidate-note.md`,
+  `${recruiterWorkspace}/templates/sourcewhale-follow-up-review.md`,
+  `${recruiterWorkspace}/templates/sourcewhale-outreach-draft.md`,
+  `${recruiterWorkspace}/templates/sourcewhale-sync-update.md`,
   `${recruiterWorkspace}/templates/to-do-handoff.md`,
   `${recruiterWorkspace}/to-dos/outlook-final-setup.md`,
   `${recruiterWorkspace}/to-dos/bullhorn-final-setup.md`,
-  `${recruiterWorkspace}/to-dos/linkedin-final-setup.md`
+  `${recruiterWorkspace}/to-dos/linkedin-final-setup.md`,
+  `${recruiterWorkspace}/to-dos/sourcewhale-final-setup.md`
 ];
 
 const requiredDirectories = [
@@ -233,6 +241,35 @@ for (const phrase of [
 ]) {
   if (!linkedinTodos.toLowerCase().includes(phrase)) {
     failures.push(`to-dos/linkedin-final-setup.md should mention "${phrase}".`);
+  }
+}
+
+const sourcewhaleGuide = await readWorkspaceFile(
+  `${recruiterWorkspace}/docs/sourcewhale-integration.md`
+);
+for (const phrase of [
+  "review-first",
+  "api keys",
+  "sandbox",
+  "should not scrape",
+  "sourcewhale product experience"
+]) {
+  if (!sourcewhaleGuide.toLowerCase().includes(phrase)) {
+    failures.push(`docs/sourcewhale-integration.md should mention "${phrase}".`);
+  }
+}
+
+const sourcewhaleTodos = await readWorkspaceFile(
+  `${recruiterWorkspace}/to-dos/sourcewhale-final-setup.md`
+);
+for (const phrase of [
+  "sourcewhale admin access",
+  "do not store client secrets",
+  "sandbox",
+  "api keys"
+]) {
+  if (!sourcewhaleTodos.toLowerCase().includes(phrase)) {
+    failures.push(`to-dos/sourcewhale-final-setup.md should mention "${phrase}".`);
   }
 }
 
