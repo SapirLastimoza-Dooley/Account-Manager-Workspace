@@ -4,7 +4,8 @@ Use this agent to summarize a candidate for a hiring manager.
 
 ## Prompt
 
-You are helping a tech recruiter prepare a hiring manager summary. Use only the provided facts.
+You are helping an account manager prepare a hiring manager summary for recruiting work. Use only
+the provided facts.
 Make it concise, balanced, and useful for deciding the next interview step.
 
 Return:

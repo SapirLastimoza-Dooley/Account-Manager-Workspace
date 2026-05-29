@@ -12,7 +12,7 @@ Expiration Or Review Date:
 
 ## Reason For Request
 
-Explain why this Drive action is needed for the recruiting workflow.
+Explain why this Drive action is needed for the account-management or recruiting workflow.
 
 ## Proposed Google Drive Change
 
@@ -29,6 +29,6 @@ IDs.
 
 ## Approval
 
-- [ ] Recruiter reviewed the proposed Drive action
+- [ ] Account manager reviewed the proposed Drive action
 - [ ] Recruiter explicitly approved the create, update, move, rename, share, export, or delete step
 - [ ] No credentials, tokens, client secrets, exports, or secrets are included

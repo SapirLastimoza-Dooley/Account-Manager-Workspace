@@ -2,7 +2,7 @@
 
 This workspace is designed to use Google Drive through Codex with a review-first workflow. The goal
 is to help organize recruiting files, prepare document summaries, create handoff drafts, and plan
-reviewed sharing or update work while keeping the recruiter in control of anything that changes
+reviewed sharing or update work while keeping the account manager in control of anything that changes
 Drive.
 
 ## Recommended Approach
@@ -10,16 +10,16 @@ Drive.
 Start with a conservative Codex workflow before connecting any API:
 
 - Prepare folder plans and file naming suggestions.
-- Summarize short recruiter-approved document notes without copying full resumes or private
+- Summarize short account-manager-approved document notes without copying full resumes or private
   threads.
-- Prepare Google Docs, Sheets, or Slides handoff drafts for recruiter review.
+- Prepare Google Docs, Sheets, or Slides handoff drafts for account-manager review.
 - Prepare sharing and permissions requests without applying them.
 - Confirm which Drive folders, shared drives, and file types are in scope.
 - Store credentials outside the repository.
 
 If API access is needed, use Google Drive API with OAuth 2.0 and least-privilege scopes. Prefer
 per-file or narrow access where possible, such as `drive.file`, before considering broad Drive
-access. Broad scopes can require extra Google review and should not be used unless the recruiter
+access. Broad scopes can require extra Google review and should not be used unless the account manager
 and account admin approve that need.
 
 ## Access Notes
@@ -46,10 +46,10 @@ Google Drive setup depends on the account and the workflow:
 - Codex should not make files public, bulk-share folders, change permissions, transfer ownership,
   or expose private folder IDs without explicit approval.
 - Codex should not upload full resumes, private threads, compensation history, or confidential
-  client information unless the recruiter approves that specific workflow.
+  client information unless the account manager approves that specific workflow.
 - Candidate data should be summarized before use.
 - Do not infer protected characteristics or fill missing candidate facts.
-- Use fictional candidates and sample files for testing unless the recruiter approves a specific
+- Use fictional clients, candidates, and sample files for testing unless the account manager approves a specific
   real-data workflow.
 
 ## Useful Google Drive Tasks
@@ -57,15 +57,15 @@ Google Drive setup depends on the account and the workflow:
 - Prepare a recruiting folder structure
 - Create file naming suggestions for candidate, client, job, and outreach files
 - Summarize a short Google Doc into a candidate note or next action
-- Prepare a Drive handoff for a hiring manager or recruiter
+- Prepare a Drive handoff for a hiring manager or account manager
 - Prepare a reviewed sharing request with recipient, role, expiration, and reason
 - Turn Drive notes into a Bullhorn, LinkedIn, Outlook, or SourceWhale-ready draft
 - Prepare cleanup recommendations without deleting or moving files
 
 ## Setup Notes
 
-Final Google Drive setup depends on the recruiter's Google account, Google Workspace admin rules,
-folder structure, sharing rules, OAuth consent setup, and approved scopes. The recruiter handoff
+Final Google Drive setup depends on the account manager's Google account, Google Workspace admin rules,
+folder structure, sharing rules, OAuth consent setup, and approved scopes. The account-manager handoff
 lives in:
 
 - `recruiter-workspace/to-dos/google-drive-final-setup.md`

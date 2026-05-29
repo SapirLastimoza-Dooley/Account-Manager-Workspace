@@ -1,21 +1,23 @@
-# Victoria Recruiting Workspace
+# Victoria Account Manager Workspace
 
-This is a Codex-first workspace for helping a tech recruiter organize candidates, draft
-communications, prepare screens, and manage follow-ups without needing to code.
+This is a Codex-first workspace for helping an account manager organize client notes, draft
+communications, manage client follow-ups, and handle recruiting work without needing to code.
 
 ## Where To Start
 
-- `recruiter-workspace/` is the friendly working area for the recruiter.
+- `recruiter-workspace/` is the friendly working area for account management and recruiting
+  workflows.
 - `development/` is the maintenance area for validation scripts and repo tooling.
 
-If you are the recruiter, start here:
+If you are the account manager, start here:
 
 - [recruiter-workspace/START_HERE.md](recruiter-workspace/START_HERE.md)
 
 ## Why This Shape
 
 - The primary interface is Codex inside VS Code.
-- The repo stores guardrails, reusable recruiting agents, workflow docs, and templates.
+- The repo stores guardrails, reusable account-management and recruiting agents, workflow docs, and
+  templates.
 - There is no web app to run or maintain.
 - Lightweight tests check that the workspace stays complete and safe to use.
 
@@ -78,7 +80,7 @@ npm run format
 ## Project Structure
 
 ```text
-recruiter-workspace/  Recruiter-facing agents, docs, templates, and plans
+recruiter-workspace/  Account-management and recruiting agents, docs, templates, and plans
 development/          Validation scripts and maintenance notes
 ```
 

@@ -1,13 +1,14 @@
 # Outlook Integration
 
 This workspace is designed to use Outlook through Codex with a review-first workflow. The goal is
-to help draft, organize, and prepare recruiting communications while keeping the recruiter in
+to help draft, organize, and prepare account-management and recruiting communications while keeping
+the account manager in
 control.
 
 ## Recommended Approach
 
 Use Microsoft Graph with delegated user access. That means Outlook actions happen as the signed-in
-recruiter, not as a background service with broad mailbox access.
+account manager, not as a background service with broad mailbox access.
 
 Start with the smallest useful permission set:
 
@@ -18,7 +19,7 @@ Start with the smallest useful permission set:
 
 ## Safety Rules
 
-- Codex may draft email text, but the recruiter should review before sending.
+- Codex may draft email text, but the account manager should review before sending.
 - Codex should not send email without explicit approval right before sending.
 - Codex should not create or modify calendar events without explicit approval.
 - Codex should not delete, archive, forward, or bulk-edit mailbox items.

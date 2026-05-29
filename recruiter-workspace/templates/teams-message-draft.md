@@ -26,4 +26,4 @@ Message:
 - [ ] No protected characteristics
 - [ ] No compensation history unless explicitly needed and appropriate
 - [ ] No private Teams thread content copied unnecessarily
-- [ ] Recruiter reviewed before sending or posting
+- [ ] Account manager reviewed before sending or posting

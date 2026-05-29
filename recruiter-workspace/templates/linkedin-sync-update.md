@@ -8,7 +8,7 @@ Requested Action:
 
 ## Current Facts
 
-Use only facts already confirmed by the recruiter, an approved LinkedIn lookup, or an approved ATS
+Use only facts already confirmed by the account manager, an approved LinkedIn lookup, or an approved ATS
 lookup.
 
 ## Proposed LinkedIn Or ATS Update
@@ -28,6 +28,6 @@ or unnecessary personal information.
 
 ## Approval
 
-- [ ] Recruiter reviewed the proposed update
+- [ ] Account manager reviewed the proposed update
 - [ ] Recruiter explicitly approved the LinkedIn or ATS action
 - [ ] No credentials, tokens, API keys, URNs, or secrets are included

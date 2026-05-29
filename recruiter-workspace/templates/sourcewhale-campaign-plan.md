@@ -25,7 +25,7 @@ Step 3:
 
 ## Personalization Facts
 
-Use short factual professional details only when they help the recruiter personalize the message.
+Use short factual professional details only when they help the account manager personalize the message.
 
 -
 
@@ -40,4 +40,4 @@ Use short factual professional details only when they help the recruiter persona
 - [ ] No protected characteristics
 - [ ] No compensation history unless explicitly needed and appropriate
 - [ ] No full resumes or long private threads copied into the plan
-- [ ] Recruiter reviewed before candidates are enrolled or messages are sent
+- [ ] Account manager reviewed before candidates are enrolled or messages are sent

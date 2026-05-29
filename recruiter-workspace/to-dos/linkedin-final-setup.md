@@ -6,16 +6,16 @@ Related Plan: `recruiter-workspace/plans/completed/2026-05-29-linkedin-integrati
 
 ## Why This Exists
 
-LinkedIn API access depends on the recruiter's LinkedIn product, developer app, Talent Solutions
+LinkedIn API access depends on the account manager's LinkedIn product, developer app, Talent Solutions
 approval, partner agreement status, and permission settings. Codex added the safe workflow files,
-but account-specific setup still needs the recruiter, LinkedIn admin, ATS admin, or LinkedIn
+but account-specific setup still needs the account manager, LinkedIn admin, ATS admin, or LinkedIn
 representative to finish.
 
 ## To-Dos
 
 - [ ] Confirm which LinkedIn product is in scope: LinkedIn Recruiter, Talent Solutions APIs,
       basic profile review, job posting, or outreach drafting.
-- [ ] Confirm whether the recruiter has approved LinkedIn Talent Solutions partner access.
+- [ ] Confirm whether the account manager has approved LinkedIn Talent Solutions partner access.
 - [ ] Confirm whether API work is needed now or whether draft-only Codex support is enough.
 - [ ] If API work is needed, create or locate the LinkedIn Developer App.
 - [ ] Confirm the allowed OAuth 2.0 scopes and whether OpenID Connect is needed.
@@ -60,6 +60,6 @@ Official references:
 
 ## When This Is Done
 
-The handoff is complete when the recruiter has confirmed the LinkedIn product, decided whether
+The handoff is complete when the account manager has confirmed the LinkedIn product, decided whether
 Codex should stay draft-only, stored any credentials securely outside Git, and confirmed which
 approved LinkedIn actions Codex may prepare for review.

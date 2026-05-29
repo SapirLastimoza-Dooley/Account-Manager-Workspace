@@ -8,8 +8,9 @@ Existing Folder Or Shared Drive:
 
 ## Proposed Folder Structure
 
-Use clear recruiting labels. Avoid protected characteristics, private candidate details, or
-confidential client names in folder names unless the recruiter confirms they are appropriate.
+Use clear account-management or recruiting labels. Avoid protected characteristics, private
+candidate details, or confidential client names in folder names unless the account manager confirms
+they are appropriate.
 
 -
 
@@ -35,6 +36,6 @@ token values, shared-link exports, or private folder IDs.
 
 ## Approval
 
-- [ ] Recruiter reviewed the proposed folder structure
+- [ ] Account manager reviewed the proposed folder structure
 - [ ] Recruiter approved any folder creation, move, rename, or permissions change
 - [ ] No credentials, tokens, exports, or secrets are included

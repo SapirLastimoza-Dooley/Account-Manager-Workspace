@@ -2,7 +2,7 @@
 
 This workspace is designed to use Bullhorn through Codex with a review-first workflow. The goal is
 to help prepare candidate, job, submission, note, task, placement, and contact work while keeping
-the recruiter in control of anything that changes Bullhorn records.
+the account manager in control of anything that changes Bullhorn records.
 
 ## Recommended Approach
 
@@ -27,7 +27,7 @@ Bullhorn REST authentication usually has these steps:
 4. Call the Bullhorn REST login endpoint with the access token.
 5. Use the returned REST URL and `BhRestToken` for REST API calls.
 
-Tokens and secrets are sensitive. They should live in the recruiter's local environment or a secure
+Tokens and secrets are sensitive. They should live in the account manager's local environment or a secure
 secret manager, not in this repo.
 
 ## Safety Rules
@@ -43,7 +43,7 @@ secret manager, not in this repo.
 ## Useful Bullhorn Tasks
 
 - Search for a candidate by record ID, name, email, or role context
-- Turn recruiter notes into a Bullhorn note draft
+- Turn account-manager notes into a Bullhorn note draft
 - Prepare a candidate status update for review
 - Draft a job submission note
 - Prepare a task or follow-up reminder
@@ -52,7 +52,7 @@ secret manager, not in this repo.
 
 ## Setup Notes
 
-Final Bullhorn API setup needs account-specific credentials and permission checks. The recruiter
+Final Bullhorn API setup needs account-specific credentials and permission checks. The account-manager
 handoff lives in:
 
 - `recruiter-workspace/to-dos/bullhorn-final-setup.md`

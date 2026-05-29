@@ -6,9 +6,9 @@ Related Plan: `recruiter-workspace/plans/completed/2026-05-29-google-drive-integ
 
 ## Why This Exists
 
-Google Drive setup depends on the recruiter's Google account, Google Workspace admin rules, folder
+Google Drive setup depends on the account manager's Google account, Google Workspace admin rules, folder
 structure, sharing rules, OAuth consent setup, approved scopes, and credential storage. Codex added
-the safe workflow files, but account-specific setup still needs the recruiter or Google Workspace
+the safe workflow files, but account-specific setup still needs the account manager or Google Workspace
 admin to finish.
 
 ## To-Dos
@@ -18,7 +18,7 @@ admin to finish.
 - [ ] Confirm whether Codex should stay draft-only for now.
 - [ ] Confirm the approved folder structure for candidates, clients, jobs, outreach, interview
       prep, admin, and completed work.
-- [ ] Confirm whether the recruiter uses My Drive, shared drives, or both.
+- [ ] Confirm whether the account manager uses My Drive, shared drives, or both.
 - [ ] Confirm who is allowed to approve file creation, updates, moves, renames, exports, deletes,
       and permissions changes.
 - [ ] If API work is needed, create or identify the Google Cloud project, enable the Drive API,
@@ -55,7 +55,7 @@ admin to finish.
 
 Google Drive API work uses OAuth 2.0, configured consent, Drive API scopes, file resources, folder
 resources, and permissions. Start with the smallest useful access and avoid broad scopes unless the
-recruiter and Google Workspace admin approve them.
+account manager and Google Workspace admin approve them.
 
 Useful references:
 
@@ -67,6 +67,6 @@ Useful references:
 
 ## When This Is Done
 
-The handoff is complete when the recruiter has confirmed the Google Drive workflow, decided whether
+The handoff is complete when the account manager has confirmed the Google Drive workflow, decided whether
 Codex should stay draft-only, stored any credentials securely outside Git, confirmed the folder
 structure, and confirmed which approved Drive actions Codex may prepare for review.

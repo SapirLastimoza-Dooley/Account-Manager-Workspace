@@ -6,9 +6,9 @@ Related Plan: `recruiter-workspace/plans/completed/2026-05-29-bullhorn-integrati
 
 ## Why This Exists
 
-Bullhorn API access depends on the recruiter's Bullhorn account, REST API credentials, data center,
+Bullhorn API access depends on the account manager's Bullhorn account, REST API credentials, data center,
 and permission settings. Codex added the safe workflow files, but the account-specific setup still
-needs the recruiter or Bullhorn admin to finish.
+needs the account manager or Bullhorn admin to finish.
 
 ## To-Dos
 
@@ -50,6 +50,6 @@ Official references:
 
 ## When This Is Done
 
-The handoff is complete when the recruiter has confirmed REST API access, stored credentials
+The handoff is complete when the account manager has confirmed REST API access, stored credentials
 securely outside Git, and decided whether Codex-assisted Bullhorn work is read-only or can make
 reviewed updates.

@@ -8,7 +8,8 @@ Related Role:
 
 ## Factual Profile Summary
 
-Write only job-relevant facts visible in the approved profile review or provided by the recruiter.
+Write only job-relevant facts visible in the approved profile review or provided by the account
+manager.
 Do not infer interest level, availability, compensation, demographic details, or protected
 characteristics.
 
@@ -20,7 +21,7 @@ Skills, titles, industries, or experience that connect to the role:
 
 ## Open Questions
 
-What needs recruiter confirmation before outreach or ATS entry?
+What needs account-manager confirmation before outreach or ATS entry?
 
 -
 

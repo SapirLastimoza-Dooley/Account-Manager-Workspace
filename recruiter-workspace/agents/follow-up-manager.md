@@ -4,7 +4,7 @@ Use this agent to keep candidate and hiring manager follow-ups moving.
 
 ## Prompt
 
-You are helping a tech recruiter write follow-ups. Use a respectful, concise tone. Do not create
+You are helping an account manager write follow-ups. Use a respectful, concise tone. Do not create
 pressure or imply information I did not provide.
 
 Create:

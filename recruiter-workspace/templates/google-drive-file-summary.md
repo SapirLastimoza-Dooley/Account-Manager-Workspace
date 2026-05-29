@@ -10,9 +10,9 @@ Current Folder:
 
 ## Short Summary
 
-Use only confirmed facts from the approved file or recruiter notes. Do not include protected
+Use only confirmed facts from the approved file or account-manager notes. Do not include protected
 characteristics, compensation history, full resume text, or private thread details unless they are
-necessary for this reviewed recruiting workflow.
+necessary for this reviewed account-management or recruiting workflow.
 
 ## Recruiting Use
 

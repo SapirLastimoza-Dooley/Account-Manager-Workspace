@@ -6,9 +6,9 @@ Related Plan: `recruiter-workspace/plans/completed/2026-05-29-sourcewhale-integr
 
 ## Why This Exists
 
-SourceWhale setup depends on the recruiter's SourceWhale product, admin permissions, connected
+SourceWhale setup depends on the account manager's SourceWhale product, admin permissions, connected
 systems, approved API access, sandbox availability, and credential storage. Codex added the safe
-workflow files, but account-specific setup still needs the recruiter, SourceWhale admin, ATS admin,
+workflow files, but account-specific setup still needs the account manager, SourceWhale admin, ATS admin,
 or SourceWhale representative to finish.
 
 ## To-Dos
@@ -16,7 +16,7 @@ or SourceWhale representative to finish.
 - [ ] Confirm which SourceWhale workflow is in scope first: campaigns, outreach drafting,
       candidate/contact notes, follow-up review, analytics, enrichment, ATS sync, or CRM work.
 - [ ] Confirm whether Codex should stay draft-only for now.
-- [ ] Confirm whether the recruiter has SourceWhale admin access.
+- [ ] Confirm whether the account manager has SourceWhale admin access.
 - [ ] Confirm whether API work is approved for this account.
 - [ ] If API work is needed, ask SourceWhale for the approved API documentation, API limits, and
       sandbox rules.
@@ -59,6 +59,6 @@ Useful references:
 
 ## When This Is Done
 
-The handoff is complete when the recruiter has confirmed the SourceWhale workflow, decided whether
+The handoff is complete when the account manager has confirmed the SourceWhale workflow, decided whether
 Codex should stay draft-only, stored any credentials securely outside Git, and confirmed which
 approved SourceWhale actions Codex may prepare for review.

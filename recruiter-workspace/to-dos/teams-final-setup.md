@@ -6,10 +6,10 @@ Related Plan: `recruiter-workspace/plans/completed/2026-05-29-microsoft-teams-in
 
 ## Why This Exists
 
-Microsoft Teams setup depends on the recruiter's Microsoft 365 account, Teams license, Microsoft
+Microsoft Teams setup depends on the account manager's Microsoft 365 account, Teams license, Microsoft
 Graph app registration, admin consent rules, approved permissions, and whether Teams actions should
 stay draft-only. Codex added the safe workflow files, but account-specific setup still needs the
-recruiter or Microsoft 365 admin to finish.
+account manager or Microsoft 365 admin to finish.
 
 ## To-Dos
 
@@ -57,7 +57,7 @@ recruiter or Microsoft 365 admin to finish.
 Microsoft Teams API work uses Microsoft Graph, delegated access, tenant consent, Teams resources,
 chatMessage resources, channel resources, and online meetings. Start with draft-only work or the
 smallest useful permission set. Avoid broad group, directory, admin, or migration permissions unless
-the recruiter and Microsoft 365 admin approve that need.
+the account manager and Microsoft 365 admin approve that need.
 
 Useful references:
 
@@ -69,7 +69,7 @@ Useful references:
 
 ## When This Is Done
 
-The handoff is complete when the recruiter has confirmed the Teams workflow, decided whether Codex
+The handoff is complete when the account manager has confirmed the Teams workflow, decided whether Codex
 should stay draft-only, stored any credentials securely outside Git, confirmed which chats,
 channels, and meetings are in scope, and confirmed which approved Teams actions Codex may prepare
 for review.

@@ -41,4 +41,4 @@ Short description:
 - [ ] Candidate details are limited to what attendees need
 - [ ] No sensitive personal details
 - [ ] No private Teams thread copied unnecessarily
-- [ ] Recruiter reviewed before creating or updating the meeting
+- [ ] Account manager reviewed before creating or updating the meeting

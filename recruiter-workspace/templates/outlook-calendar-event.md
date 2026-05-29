@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Interview, recruiter screen, hiring manager sync, debrief, or other:
+Interview, candidate screen, client sync, hiring manager sync, debrief, or other:
 
 ## Title
 
@@ -34,4 +34,4 @@ Short agenda or notes:
 
 - [ ] Candidate details are limited to what attendees need
 - [ ] No sensitive personal details
-- [ ] Recruiter reviewed before creating or updating the event
+- [ ] Account manager reviewed before creating or updating the event

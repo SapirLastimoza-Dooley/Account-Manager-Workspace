@@ -1,6 +1,6 @@
 # Mac Setup
 
-Use these steps on the Mac where the recruiter will work.
+Use these steps on the Mac where the account manager will work.
 
 ## Install
 
@@ -28,6 +28,6 @@ If the check passes, the workspace is ready.
 Use this:
 
 ```text
-Read AGENTS.md and recruiter-workspace/START_HERE.md. Help me use this recruiting workspace
-safely. Do not make changes until I ask.
+Read AGENTS.md and recruiter-workspace/START_HERE.md. Help me use this account management and
+recruiting workspace safely. Do not make changes until I ask.
 ```

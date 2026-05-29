@@ -1,4 +1,4 @@
-# Recruiter Workspace
+# Account Manager Workspace
 
 This is the folder to use day to day.
 
@@ -8,12 +8,12 @@ Start with:
 
 Useful folders:
 
-- `agents/` has reusable Codex helpers.
+- `agents/` has reusable Codex helpers for account management and recruiting work.
 - `docs/` has plain-English workflow and privacy guidance.
 - `templates/` has copyable notes and plan templates.
 - `plans/active/` has plans currently being reviewed or implemented.
 - `plans/completed/` has finished plans.
-- `to-dos/` has final setup tasks and handoffs for anything the recruiter still needs to do.
+- `to-dos/` has final setup tasks and handoffs for anything the account manager still needs to do.
 
 Integration guides:
 

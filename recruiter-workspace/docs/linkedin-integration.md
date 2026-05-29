@@ -2,16 +2,17 @@
 
 This workspace is designed to use LinkedIn through Codex with a review-first workflow. The goal is
 to help prepare sourcing, profile review, outreach, job posting, and ATS sync work while keeping
-the recruiter in control of anything that sends data to LinkedIn or another recruiting system.
+the account manager in control of anything that sends data to LinkedIn or another recruiting
+system.
 
 ## Recommended Approach
 
 Start with a conservative Codex workflow before connecting any API:
 
 - Prepare sourcing searches and profile review notes.
-- Draft outreach and InMail text for recruiter review.
+- Draft outreach and InMail text for account-manager review.
 - Prepare job posting and sync drafts without sending them.
-- Confirm whether the recruiter has LinkedIn Talent Solutions partner access before planning API
+- Confirm whether the account manager has LinkedIn Talent Solutions partner access before planning API
   work.
 - Store credentials outside the repository.
 
@@ -47,7 +48,7 @@ LinkedIn API access depends on the product:
 ## Useful LinkedIn Tasks
 
 - Prepare Boolean sourcing searches
-- Summarize a short professional profile into a recruiter note
+- Summarize a short professional profile into a recruiting note
 - Draft candidate outreach or InMail for review
 - Turn LinkedIn profile facts into a Bullhorn-ready note draft
 - Prepare job posting fields before an approved posting workflow
@@ -56,8 +57,8 @@ LinkedIn API access depends on the product:
 
 ## Setup Notes
 
-Final LinkedIn setup depends on the recruiter's LinkedIn product, account permissions, and
-approved API access. The recruiter handoff lives in:
+Final LinkedIn setup depends on the account manager's LinkedIn product, account permissions, and
+approved API access. The account-manager handoff lives in:
 
 - `recruiter-workspace/to-dos/linkedin-final-setup.md`
 

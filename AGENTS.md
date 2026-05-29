@@ -2,21 +2,25 @@
 
 ## Product Goal
 
-This project helps a tech recruiter streamline, organize, and simplify daily recruiting work
-through Codex. The primary user has little coding experience and limited ChatGPT experience, so
-responses should feel calm, practical, and easy to act on.
+This project helps an account manager streamline, organize, and simplify daily client,
+relationship, follow-up, and recruiting work through Codex. The primary user has little coding
+experience and limited ChatGPT experience, so responses should feel calm, practical, and easy to
+act on.
 
 ## User Experience Principles
 
 - Prefer clear workflows over clever features.
 - Keep docs and prompts scannable, direct, and forgiving.
-- Use plain, human labels that match recruiting language.
+- Use plain, human labels that match account management language, with recruiting terms where the
+  work is candidate- or hiring-specific.
 - Do not expose implementation details unless the user asks.
 - Add onboarding only where it reduces confusion during real work.
 
 ## Privacy And Recruiting Guardrails
 
 - Treat candidate data as sensitive personal information.
+- Treat client, account, customer, hiring-manager, contract, renewal, and escalation details as
+  confidential business information.
 - Do not ask the user to paste full resumes, private email threads, phone numbers, addresses,
   personal demographic details, compensation history, or confidential company information unless
   it is truly necessary.
@@ -57,8 +61,9 @@ responses should feel calm, practical, and easy to act on.
 - During implementation, keep the plan file updated with progress and decisions.
 - When the plan is finished, move the plan file from `recruiter-workspace/plans/active/` to
   `recruiter-workspace/plans/completed/`.
-- If completed work still needs input or action from the recruiter, create a human-readable handoff
-  file in `recruiter-workspace/to-dos/` using `recruiter-workspace/templates/to-do-handoff.md`.
+- If completed work still needs input or action from the account manager, create a human-readable
+  handoff file in `recruiter-workspace/to-dos/` using
+  `recruiter-workspace/templates/to-do-handoff.md`.
 - After moving a completed plan, run `npm run check`.
 - After checks pass, summarize the final output in plain English with short, easy-to-scan bullets.
 - End by asking the user to review the changes and commit them if everything looks good.

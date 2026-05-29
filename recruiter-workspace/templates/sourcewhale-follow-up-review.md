@@ -12,13 +12,13 @@ Reply, no reply, bounced, interested, not interested, paused, or other:
 
 ## Confirmed Facts
 
-Use only facts from the recruiter or approved SourceWhale review:
+Use only facts from the account manager or approved SourceWhale review:
 
 -
 
 ## Recommended Next Step
 
-Draft the next action for recruiter review:
+Draft the next action for account-manager review:
 
 -
 

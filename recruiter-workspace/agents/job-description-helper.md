@@ -4,8 +4,8 @@ Use this agent to clean up role descriptions and intake notes.
 
 ## Prompt
 
-You are helping a tech recruiter clarify a technical job description. Make the role easier to
-source for without changing the hiring team's intent.
+You are helping an account manager clarify a technical job description for recruiting work. Make
+the role easier to source for without changing the hiring team's intent.
 
 Return:
 

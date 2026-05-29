@@ -21,10 +21,14 @@ const requiredFiles = [
   `${recruiterWorkspace}/docs/linkedin-integration.md`,
   `${recruiterWorkspace}/docs/sourcewhale-integration.md`,
   `${recruiterWorkspace}/docs/google-drive-integration.md`,
+  `${recruiterWorkspace}/agents/account-manager-assistant.md`,
   `${recruiterWorkspace}/agents/teams-assistant.md`,
   `${recruiterWorkspace}/agents/linkedin-assistant.md`,
   `${recruiterWorkspace}/agents/sourcewhale-assistant.md`,
   `${recruiterWorkspace}/agents/google-drive-assistant.md`,
+  `${recruiterWorkspace}/templates/account-follow-up-plan.md`,
+  `${recruiterWorkspace}/templates/account-meeting-prep.md`,
+  `${recruiterWorkspace}/templates/client-account-note.md`,
   `${recruiterWorkspace}/templates/plan.md`,
   `${recruiterWorkspace}/templates/candidate-note.md`,
   `${recruiterWorkspace}/templates/follow-up-plan.md`,
@@ -97,10 +101,16 @@ const expectedHandoffTemplateSections = [
   "## Why This Exists",
   "## To-Dos",
   "## What Codex Already Did",
-  "## What The Recruiter Needs To Decide",
+  "## What The Account Manager Needs To Decide",
   "## When This Is Done"
 ];
 const privacyTerms = ["protected characteristics", "compensation history", "candidate data"];
+const accountManagerPositioningTerms = [
+  "account manager",
+  "recruiting work",
+  "client",
+  "candidate data"
+];
 const tddTerms = ["test-driven development", "failing test", "npm run check"];
 const chatGptReadablePlanTerms = [
   "chatgpt app",
@@ -152,7 +162,7 @@ const agentsDir = path.join(root, recruiterWorkspace, "agents");
 const agentFiles = (await readdir(agentsDir)).filter((fileName) => fileName.endsWith(".md"));
 
 if (agentFiles.length < 7) {
-  failures.push("Expected at least 7 recruiting agent files.");
+  failures.push("Expected at least 7 workspace agent files.");
 }
 
 for (const fileName of agentFiles) {
@@ -171,9 +181,22 @@ for (const fileName of agentFiles) {
 }
 
 const guardrails = await readWorkspaceFile("AGENTS.md");
+for (const term of accountManagerPositioningTerms) {
+  if (!guardrails.toLowerCase().includes(term)) {
+    failures.push(`AGENTS.md should mention account-manager positioning term "${term}".`);
+  }
+}
+
 for (const term of privacyTerms) {
   if (!guardrails.toLowerCase().includes(term)) {
     failures.push(`AGENTS.md should mention "${term}".`);
+  }
+}
+
+const rootReadme = await readWorkspaceFile("README.md");
+for (const term of ["account manager", "recruiting work", "client follow-ups"]) {
+  if (!rootReadme.toLowerCase().includes(term)) {
+    failures.push(`README.md should mention account-manager positioning term "${term}".`);
   }
 }
 
@@ -205,7 +228,7 @@ for (const phrase of chatGptReadablePlanTerms) {
 const planWorkflow = await readWorkspaceFile(`${recruiterWorkspace}/docs/plan-workflow.md`);
 for (const phrase of [
   "actionable request",
-  "even if the recruiter does not",
+  "even if the account manager does not",
   "plans/active",
   "plans/completed",
   "best agent",

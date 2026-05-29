@@ -1,23 +1,23 @@
 # Plan Workflow
 
-Use this workflow for every actionable request. The recruiter does not need to remember to ask
-for a plan.
+Use this workflow for every actionable request. The account manager does not need to remember to
+ask for a plan.
 
 ## How It Works
 
-1. The recruiter asks Codex to do something.
+1. The account manager asks Codex to do something.
 2. Codex chooses the best agent from `recruiter-workspace/agents/`.
 3. Codex creates a new Markdown file in `recruiter-workspace/plans/active/`.
-4. The recruiter reviews the plan and edits or approves it.
+4. The account manager reviews the plan and edits or approves it.
 5. Codex records the test-first check that should fail or be missing before the change.
 6. Codex implements the approved plan.
 7. Codex updates the plan with progress, decisions, and completion notes.
 8. Codex moves the finished plan to `recruiter-workspace/plans/completed/`.
-9. If the work needs recruiter input or follow-up, Codex creates a handoff file in
+9. If the work needs account-manager input or follow-up, Codex creates a handoff file in
    `recruiter-workspace/to-dos/`.
 10. Codex runs `npm run check`.
 11. Codex summarizes the final output in plain English.
-12. Codex asks the recruiter to review and commit the changes if everything looks good.
+12. Codex asks the account manager to review and commit the changes if everything looks good.
 
 ## ChatGPT App Readability
 
@@ -46,7 +46,7 @@ Every completed plan should record:
 
 ## Automatic Plans
 
-Codex should create a plan for any actionable request, even if the recruiter does not use the
+Codex should create a plan for any actionable request, even if the account manager does not use the
 word "plan."
 
 Examples:
@@ -72,7 +72,7 @@ Examples:
 
 ## Approval Rule
 
-Codex should not implement a draft plan until the recruiter explicitly approves it.
+Codex should not implement a draft plan until the account manager explicitly approves it.
 
 Approval can be simple:
 
@@ -98,7 +98,7 @@ Do not leave completed plans in the active folder.
 
 ## To-Do Handoffs
 
-If the work ends with anything the recruiter still needs to do, create a human-readable handoff
+If the work ends with anything the account manager still needs to do, create a human-readable handoff
 file in:
 
 ```text
@@ -112,7 +112,7 @@ YYYY-MM-DD-short-task-name.md
 ```
 
 Use `recruiter-workspace/templates/to-do-handoff.md` as the structure. The handoff should be clear
-enough that the recruiter can complete the remaining steps without reading the implementation
+enough that the account manager can complete the remaining steps without reading the implementation
 details.
 
 ## Final Summary
@@ -122,7 +122,7 @@ After a plan is completed, Codex should give a short, easy-to-read summary that 
 - What changed
 - Which plan was completed
 - Whether checks passed
-- Anything the recruiter should review closely
+- Anything the account manager should review closely
 - A direct reminder to review and commit the changes if everything looks good
 
-Use plain English. Avoid technical detail unless it affects the recruiter.
+Use plain English. Avoid technical detail unless it affects the account manager.

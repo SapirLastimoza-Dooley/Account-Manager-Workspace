@@ -32,7 +32,7 @@ Briefly explain the recruiting purpose of the Teams discussion or update.
 
 Summarize sensitive details instead of copying them. Do not include protected characteristics,
 compensation history, full resume text, private thread details, personal contact details,
-credentials, tokens, tenant IDs, chat IDs, channel IDs, or meeting links unless the recruiter
+credentials, tokens, tenant IDs, chat IDs, channel IDs, or meeting links unless the account manager
 approved that exact use.
 
 ## Review Before Sharing

@@ -1,9 +1,9 @@
 {
-  "name": "victoria-recruiting-workspace",
+  "name": "victoria-account-manager-workspace",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "A Codex-first recruiting workspace with guardrails, reusable agents, and workflow templates.",
+  "description": "A Codex-first account manager workspace with recruiting guardrails, reusable agents, and workflow templates.",
   "scripts": {
     "test": "node development/scripts/validate-workspace.mjs",
     "check": "npm run format:check && npm run test",

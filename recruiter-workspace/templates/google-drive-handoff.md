@@ -24,7 +24,7 @@ Briefly explain the recruiting purpose of the file or folder.
 
 Summarize sensitive details instead of copying them. Do not include protected characteristics,
 compensation history, full resume text, private thread details, credentials, tokens, shared-link
-lists, or private folder IDs unless the recruiter approved that exact use.
+lists, or private folder IDs unless the account manager approved that exact use.
 
 ## Review Before Sharing
 

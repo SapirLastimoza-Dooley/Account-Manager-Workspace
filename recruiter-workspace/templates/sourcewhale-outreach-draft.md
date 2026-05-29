@@ -26,4 +26,4 @@ Body:
 - [ ] No protected characteristics
 - [ ] No compensation history unless explicitly needed and appropriate
 - [ ] No private thread content copied unnecessarily
-- [ ] Recruiter reviewed before sending or adding to a campaign
+- [ ] Account manager reviewed before sending or adding to a campaign

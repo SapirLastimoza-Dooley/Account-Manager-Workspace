@@ -1,6 +1,6 @@
 # Outlook Final Setup To-Dos
 
-Complete these steps on the recruiter's Mac after this repo is cloned there.
+Complete these steps on the account manager's Mac after this repo is cloned there.
 
 ## 1. Confirm Account Type
 
@@ -12,7 +12,7 @@ Complete these steps on the recruiter's Mac after this repo is cloned there.
 ## 2. Create Or Approve A Microsoft Graph App
 
 - [ ] Sign in to Microsoft Entra admin center or ask IT to do it.
-- [ ] Create an app registration for this local recruiting workspace.
+- [ ] Create an app registration for this local account-management and recruiting workspace.
 - [ ] Configure it for delegated user access.
 - [ ] Add only the permissions she needs: - `User.Read` - `Mail.Send`, if sending email through Outlook will be enabled - `Calendars.ReadWrite`, if creating or editing calendar events will be enabled - `offline_access`, only if the chosen tool needs persistent sign-in
 - [ ] Grant user or admin consent as required by the account.

@@ -28,4 +28,4 @@ Body:
 - [ ] No protected characteristics
 - [ ] No compensation history unless explicitly needed and appropriate
 - [ ] No private thread content copied unnecessarily
-- [ ] Recruiter reviewed before sending
+- [ ] Account manager reviewed before sending

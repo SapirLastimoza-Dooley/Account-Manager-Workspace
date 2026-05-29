@@ -1,7 +1,7 @@
 # Start Here
 
-This project is a Codex workspace for keeping recruiting work organized. You do not need to
-know how to code to use it.
+This project is a Codex workspace for keeping account management and recruiting work organized.
+You do not need to know how to code to use it.
 
 ## One-Time Setup
 
@@ -21,7 +21,9 @@ npm install
 Open Codex and ask for help in plain English. Useful first requests:
 
 - "Create a plan for drafting candidate outreach."
-- "Create a plan for preparing a recruiter screen."
+- "Create a plan for preparing a client follow-up."
+- "Create a plan for organizing these account notes."
+- "Create a plan for preparing a candidate screen."
 - "Create a plan for organizing these candidate notes."
 - "Check the workspace and tell me if anything is broken."
 
@@ -54,6 +56,8 @@ in `to-dos/`.
 Use plain English. Good requests look like:
 
 - "Create a plan for tracking candidates I need to follow up with this week."
+- "Create a plan for tracking client follow-ups this week."
+- "Add a reusable prompt for account meeting prep."
 - "Create a plan for improving my hiring manager summaries."
 - "Add a reusable prompt for writing a hiring manager summary."
 - "Run the checks and tell me if anything is broken."

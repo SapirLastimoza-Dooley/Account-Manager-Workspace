@@ -8,7 +8,7 @@ Requested Action:
 
 ## Current Facts
 
-Use only facts already confirmed by the recruiter, an approved SourceWhale lookup, or an approved
+Use only facts already confirmed by the account manager, an approved SourceWhale lookup, or an approved
 ATS/CRM lookup.
 
 ## Proposed SourceWhale Or ATS Update
@@ -28,6 +28,6 @@ or unnecessary personal information.
 
 ## Approval
 
-- [ ] Recruiter reviewed the proposed update
+- [ ] Account manager reviewed the proposed update
 - [ ] Recruiter explicitly approved the SourceWhale or ATS action
 - [ ] No credentials, tokens, API keys, private docs, customer exports, or secrets are included

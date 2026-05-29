@@ -6,7 +6,7 @@ Related Plan:
 
 ## Why This Exists
 
-What still needs the recruiter to do?
+What still needs the account manager to do?
 
 ## To-Dos
 
@@ -16,7 +16,7 @@ What still needs the recruiter to do?
 
 -
 
-## What The Recruiter Needs To Decide
+## What The Account Manager Needs To Decide
 
 -
 
@@ -26,4 +26,4 @@ Plain-English notes, links, or reminders:
 
 ## When This Is Done
 
-How the recruiter will know the handoff is complete:
+How the account manager will know the handoff is complete:

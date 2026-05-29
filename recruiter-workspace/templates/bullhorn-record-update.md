@@ -8,7 +8,7 @@ Requested Change:
 
 ## Current Facts
 
-Use only facts already confirmed by the recruiter or an approved Bullhorn lookup.
+Use only facts already confirmed by the account manager or an approved Bullhorn lookup.
 
 ## Proposed Bullhorn Update
 
@@ -27,6 +27,6 @@ or unnecessary personal information.
 
 ## Approval
 
-- [ ] Recruiter reviewed the proposed update
+- [ ] Account manager reviewed the proposed update
 - [ ] Recruiter explicitly approved writing this change to Bullhorn
 - [ ] No credentials, tokens, or secrets are included

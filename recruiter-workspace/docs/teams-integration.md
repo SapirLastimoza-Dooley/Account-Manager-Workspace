@@ -1,22 +1,24 @@
 # Microsoft Teams Integration
 
 This workspace is designed to use Microsoft Teams through Codex with a review-first workflow. The
-goal is to help prepare recruiting messages, meeting details, channel updates, and collaboration
-notes while keeping the recruiter in control of anything that posts to Teams or changes a meeting.
+goal is to help prepare account-management and recruiting messages, meeting details, channel
+updates, and collaboration notes while keeping the account manager in control of anything that
+posts to Teams or changes a meeting.
 
 ## Recommended Approach
 
 Start with draft-only Teams support before connecting any API:
 
-- Prepare Teams message drafts for candidates, hiring managers, sourcers, or recruiting partners.
+- Prepare Teams message drafts for clients, candidates, hiring managers, sourcers, or recruiting
+  partners.
 - Prepare channel update drafts for approved recruiting channels.
 - Prepare Teams meeting details, agendas, attendee lists, and follow-up notes.
-- Summarize short recruiter-approved Teams notes into next actions.
+- Summarize short account-manager-approved Teams notes into next actions.
 - Confirm which Teams chats, channels, meetings, and workflows are in scope.
 - Store credentials outside the repository.
 
 If API access is needed, use Microsoft Graph with delegated user access where possible. That means
-Teams actions happen as the signed-in recruiter, not as a broad background service. Start with the
+Teams actions happen as the signed-in account manager, not as a broad background service. Start with the
 smallest useful permission set:
 
 - `User.Read` for sign-in.
@@ -25,7 +27,7 @@ smallest useful permission set:
 - `ChannelMessage.Send` only if Codex will help post reviewed channel messages.
 - `offline_access` only if the chosen tool needs to stay signed in between sessions.
 
-Do not request broad Teams, group, directory, or migration permissions unless the recruiter and her
+Do not request broad Teams, group, directory, or migration permissions unless the account manager and her
 Microsoft 365 admin approve a specific need.
 
 ## Access Notes
@@ -38,7 +40,7 @@ Microsoft Teams setup depends on the account and the workflow:
 3. Teams chat and channel message APIs are for messages people will read, not logging or bulk
    migration.
 4. Creating online meetings through `POST /me/onlineMeetings` creates a standalone meeting that is
-   not automatically added to the user's calendar. If the recruiter needs a calendar-backed
+   not automatically added to the user's calendar. If the account manager needs a calendar-backed
    interview, use the Outlook calendar workflow instead.
 5. Creating online meetings with delegated access is for Microsoft 365 work or school accounts;
    personal Microsoft accounts are not supported for that action.
@@ -57,25 +59,25 @@ Microsoft Teams setup depends on the account and the workflow:
 - Codex should not scrape Teams, bulk-export Teams data, or use Teams as a log file.
 - Candidate data should be summarized before use.
 - Do not include full resumes, private Teams threads, compensation history, private contact
-  details, or confidential client information unless the recruiter approves that exact use.
+  details, or confidential client information unless the account manager approves that exact use.
 - Do not infer protected characteristics or fill missing candidate facts.
-- Use fictional candidates and sample messages for testing unless the recruiter approves a
+- Use fictional clients, candidates, and sample messages for testing unless the account manager approves a
   specific real-data workflow.
 
 ## Useful Teams Tasks
 
 - Draft a Teams message to a hiring manager after a candidate screen.
 - Draft a channel update about a role, intake change, or interview schedule.
-- Prepare a Teams meeting agenda for a recruiter screen, hiring manager sync, or debrief.
+- Prepare a Teams meeting agenda for a candidate screen, client sync, hiring manager sync, or debrief.
 - Turn short Teams notes into a candidate note, follow-up plan, or Outlook draft.
 - Prepare a reviewed follow-up message after an interview or debrief.
 - Summarize approved Teams decisions into next actions without copying the whole thread.
 
 ## Setup Notes
 
-Final Microsoft Teams setup depends on the recruiter's Microsoft 365 account, Teams license,
+Final Microsoft Teams setup depends on the account manager's Microsoft 365 account, Teams license,
 Microsoft Graph app registration, admin consent rules, approved scopes, and whether Teams actions
-should stay draft-only. The recruiter handoff lives in:
+should stay draft-only. The account-manager handoff lives in:
 
 - `recruiter-workspace/to-dos/teams-final-setup.md`
 
