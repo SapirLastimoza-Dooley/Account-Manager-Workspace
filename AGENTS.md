@@ -39,8 +39,8 @@ responses should feel calm, practical, and easy to act on.
 
 ## Plan Workflow
 
-- When the user asks for work to be planned, create a new Markdown plan file in
-  `recruiter-workspace/plans/active/`.
+- For every actionable user request, create a new Markdown plan file in
+  `recruiter-workspace/plans/active/`, even if the user does not ask for a plan.
 - Name plan files with the date and a short slug, such as `2026-05-29-follow-up-workflow.md`.
 - Choose the best matching agent from `recruiter-workspace/agents/` and name that agent in the
   plan.
@@ -51,6 +51,8 @@ responses should feel calm, practical, and easy to act on.
 - During implementation, keep the plan file updated with progress and decisions.
 - When the plan is finished, move the plan file from `recruiter-workspace/plans/active/` to
   `recruiter-workspace/plans/completed/`.
+- If completed work still needs input or action from the recruiter, create a human-readable handoff
+  file in `recruiter-workspace/to-dos/` using `recruiter-workspace/templates/to-do-handoff.md`.
 - After moving a completed plan, run `npm run check`.
 - After checks pass, summarize the final output in plain English with short, easy-to-scan bullets.
 - End by asking the user to review the changes and commit them if everything looks good.

@@ -46,6 +46,7 @@ Changes requested before implementation:
 - [ ] Work implemented
 - [ ] `npm run check` passed
 - [ ] Plan moved to `plans/completed/`
+- [ ] To-do handoff created if recruiter input is still needed
 - [ ] Final summary shared with reviewer
 - [ ] Reviewer asked to review and commit if everything looks good
 

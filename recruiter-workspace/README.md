@@ -13,6 +13,6 @@ Useful folders:
 - `templates/` has copyable notes and plan templates.
 - `plans/active/` has plans currently being reviewed or implemented.
 - `plans/completed/` has finished plans.
-- `to-dos/` has final setup tasks to complete on the recruiter's machine.
+- `to-dos/` has final setup tasks and handoffs for anything the recruiter still needs to do.
 
 The `development/` folder at the repo root is for maintenance and validation.

@@ -22,6 +22,7 @@ const requiredFiles = [
   `${recruiterWorkspace}/templates/intake-notes.md`,
   `${recruiterWorkspace}/templates/outlook-email-draft.md`,
   `${recruiterWorkspace}/templates/outlook-calendar-event.md`,
+  `${recruiterWorkspace}/templates/to-do-handoff.md`,
   `${recruiterWorkspace}/to-dos/outlook-final-setup.md`
 ];
 
@@ -59,6 +60,13 @@ const expectedPlanTemplateSections = [
   "## Proposed Steps",
   "## Completion Checklist",
   "## Final Summary For Reviewer"
+];
+const expectedHandoffTemplateSections = [
+  "## Why This Exists",
+  "## To-Dos",
+  "## What Codex Already Did",
+  "## What The Recruiter Needs To Decide",
+  "## When This Is Done"
 ];
 const privacyTerms = ["protected characteristics", "compensation history", "candidate data"];
 
@@ -139,9 +147,25 @@ for (const section of expectedPlanTemplateSections) {
 }
 
 const planWorkflow = await readWorkspaceFile(`${recruiterWorkspace}/docs/plan-workflow.md`);
-for (const phrase of ["plans/active", "plans/completed", "best agent", "review and commit"]) {
+for (const phrase of [
+  "actionable request",
+  "even if the recruiter does not",
+  "plans/active",
+  "plans/completed",
+  "best agent",
+  "to-dos",
+  "handoff",
+  "review and commit"
+]) {
   if (!planWorkflow.toLowerCase().includes(phrase)) {
     failures.push(`docs/plan-workflow.md should mention "${phrase}".`);
+  }
+}
+
+const handoffTemplate = await readWorkspaceFile(`${recruiterWorkspace}/templates/to-do-handoff.md`);
+for (const section of expectedHandoffTemplateSections) {
+  if (!handoffTemplate.includes(section)) {
+    failures.push(`${recruiterWorkspace}/templates/to-do-handoff.md is missing ${section}.`);
   }
 }
 
