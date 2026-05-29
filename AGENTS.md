@@ -39,15 +39,18 @@ responses should feel calm, practical, and easy to act on.
 
 ## Plan Workflow
 
-- When the user asks for work to be planned, create a new Markdown plan file in `plans/active/`.
+- When the user asks for work to be planned, create a new Markdown plan file in
+  `recruiter-workspace/plans/active/`.
 - Name plan files with the date and a short slug, such as `2026-05-29-follow-up-workflow.md`.
-- Choose the best matching agent from `agents/` and name that agent in the plan.
-- Use `templates/plan.md` as the structure for every new plan.
+- Choose the best matching agent from `recruiter-workspace/agents/` and name that agent in the
+  plan.
+- Use `recruiter-workspace/templates/plan.md` as the structure for every new plan.
 - Set new plans to `Status: Draft`.
 - Do not implement a draft plan until the user reviews and approves it.
 - If the user edits the plan, update the plan file before implementing.
 - During implementation, keep the plan file updated with progress and decisions.
-- When the plan is finished, move the plan file from `plans/active/` to `plans/completed/`.
+- When the plan is finished, move the plan file from `recruiter-workspace/plans/active/` to
+  `recruiter-workspace/plans/completed/`.
 - After moving a completed plan, run `npm run check`.
 - After checks pass, summarize the final output in plain English with short, easy-to-scan bullets.
 - End by asking the user to review the changes and commit them if everything looks good.

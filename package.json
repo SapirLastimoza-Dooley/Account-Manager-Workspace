@@ -5,7 +5,7 @@
   "type": "module",
   "description": "A Codex-first recruiting workspace with guardrails, reusable agents, and workflow templates.",
   "scripts": {
-    "test": "node scripts/validate-workspace.mjs",
+    "test": "node development/scripts/validate-workspace.mjs",
     "check": "npm run format:check && npm run test",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -17,16 +17,19 @@
       "prettier --write"
     ],
     "AGENTS.md": [
-      "node scripts/validate-workspace.mjs"
+      "node development/scripts/validate-workspace.mjs"
     ],
-    "agents/*.md": [
-      "node scripts/validate-workspace.mjs"
+    "development/**/*.mjs": [
+      "node development/scripts/validate-workspace.mjs"
     ],
-    "docs/*.md": [
-      "node scripts/validate-workspace.mjs"
+    "recruiter-workspace/agents/*.md": [
+      "node development/scripts/validate-workspace.mjs"
     ],
-    "templates/*.md": [
-      "node scripts/validate-workspace.mjs"
+    "recruiter-workspace/docs/*.md": [
+      "node development/scripts/validate-workspace.mjs"
+    ],
+    "recruiter-workspace/templates/*.md": [
+      "node development/scripts/validate-workspace.mjs"
     ]
   },
   "engines": {

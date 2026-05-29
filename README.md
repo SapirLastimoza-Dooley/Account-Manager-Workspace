@@ -3,6 +3,15 @@
 This is a Codex-first workspace for helping a tech recruiter organize candidates, draft
 communications, prepare screens, and manage follow-ups without needing to code.
 
+## Where To Start
+
+- `recruiter-workspace/` is the friendly working area for the recruiter.
+- `development/` is the maintenance area for validation scripts and repo tooling.
+
+If you are the recruiter, start here:
+
+- [recruiter-workspace/START_HERE.md](recruiter-workspace/START_HERE.md)
+
 ## Why This Shape
 
 - The primary interface is Codex inside VS Code.
@@ -12,26 +21,21 @@ communications, prepare screens, and manage follow-ups without needing to code.
 
 ## Getting Started
 
-If you are opening this project for the first time, start here:
-
-- [START_HERE.md](START_HERE.md)
-
 Install Node.js 20 or newer, then run this once:
 
 ```bash
 npm install
 ```
 
-Most daily work should happen by asking Codex to use the files in `agents/`, `docs/`, and
-`templates/`.
+Most daily work should happen by asking Codex to use the files in `recruiter-workspace/`.
 
 The main workflow is plan-first:
 
 1. Ask Codex to create a plan.
-2. Codex chooses the best agent and writes a new plan in `plans/active/`.
+2. Codex chooses the best agent and writes a new plan in `recruiter-workspace/plans/active/`.
 3. Review or edit the plan.
 4. Ask Codex to implement the approved plan.
-5. When finished, Codex moves the plan to `plans/completed/`.
+5. When finished, Codex moves the plan to `recruiter-workspace/plans/completed/`.
 
 ## Useful Commands
 
@@ -44,11 +48,8 @@ npm run format
 ## Project Structure
 
 ```text
-agents/       Reusable Codex recruiting agents
-docs/         Plain-English operating guides and guardrails
-plans/        Active and completed plan files
-templates/    Copyable templates for recurring recruiting work
-scripts/      Workspace validation checks
+recruiter-workspace/  Recruiter-facing agents, docs, templates, and plans
+development/          Validation scripts and maintenance notes
 ```
 
 ## Pre-Commit Hooks

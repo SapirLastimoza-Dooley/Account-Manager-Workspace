@@ -5,12 +5,12 @@ Use this workflow for almost every meaningful recruiting task.
 ## How It Works
 
 1. The recruiter asks Codex to create a plan.
-2. Codex chooses the best agent from `agents/`.
-3. Codex creates a new Markdown file in `plans/active/`.
+2. Codex chooses the best agent from `recruiter-workspace/agents/`.
+3. Codex creates a new Markdown file in `recruiter-workspace/plans/active/`.
 4. The recruiter reviews the plan and edits or approves it.
 5. Codex implements the approved plan.
 6. Codex updates the plan with progress, decisions, and completion notes.
-7. Codex moves the finished plan to `plans/completed/`.
+7. Codex moves the finished plan to `recruiter-workspace/plans/completed/`.
 8. Codex runs `npm run check`.
 9. Codex summarizes the final output in plain English.
 10. Codex asks the recruiter to review and commit the changes if everything looks good.

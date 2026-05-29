@@ -28,6 +28,6 @@ If the check passes, the workspace is ready.
 Use this:
 
 ```text
-Read START_HERE.md and AGENTS.md. Help me use this recruiting workspace safely. Do not make
-changes until I ask.
+Read AGENTS.md and recruiter-workspace/START_HERE.md. Help me use this recruiting workspace
+safely. Do not make changes until I ask.
 ```

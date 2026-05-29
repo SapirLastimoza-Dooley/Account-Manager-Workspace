@@ -1,0 +1,17 @@
+# Recruiter Workspace
+
+This is the folder to use day to day.
+
+Start with:
+
+- [START_HERE.md](START_HERE.md)
+
+Useful folders:
+
+- `agents/` has reusable Codex helpers.
+- `docs/` has plain-English workflow and privacy guidance.
+- `templates/` has copyable notes and plan templates.
+- `plans/active/` has plans currently being reviewed or implemented.
+- `plans/completed/` has finished plans.
+
+The `development/` folder at the repo root is for maintenance and validation.

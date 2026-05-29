@@ -26,7 +26,7 @@ Open Codex and ask for help in plain English. Useful first requests:
 - "Check the workspace and tell me if anything is broken."
 
 The reusable agents live in `agents/`. Templates live in `templates/`. Privacy rules live in
-`docs/privacy.md`.
+`docs/privacy.md`. The `development/` folder is for maintenance and can usually be ignored.
 
 ## Plan First
 
@@ -34,12 +34,12 @@ For any real task, ask Codex to create a plan first. Codex should save the plan 
 `plans/active/`, wait for you to review it, then implement it only after you approve. When the
 work is done, Codex should move the plan to `plans/completed/`.
 
-## Before Asking Codex To Change The App
+## Before Asking Codex To Help
 
 Use plain English. Good requests look like:
 
-- "Add a place to track candidates I need to follow up with this week."
-- "Make the candidate cards easier to scan."
+- "Create a plan for tracking candidates I need to follow up with this week."
+- "Create a plan for improving my hiring manager summaries."
 - "Add a reusable prompt for writing a hiring manager summary."
 - "Run the checks and tell me if anything is broken."
 

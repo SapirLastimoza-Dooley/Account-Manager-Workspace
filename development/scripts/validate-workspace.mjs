@@ -2,24 +2,38 @@ import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 
 const root = process.cwd();
+const recruiterWorkspace = "recruiter-workspace";
 
 const requiredFiles = [
   "AGENTS.md",
-  "START_HERE.md",
   "README.md",
-  "docs/privacy.md",
-  "docs/codex-workflow.md",
-  "docs/setup-mac.md",
-  "docs/plan-workflow.md",
-  "templates/plan.md",
-  "templates/candidate-note.md",
-  "templates/follow-up-plan.md",
-  "templates/intake-notes.md"
+  "development/README.md",
+  "development/scripts/validate-workspace.mjs",
+  `${recruiterWorkspace}/README.md`,
+  `${recruiterWorkspace}/START_HERE.md`,
+  `${recruiterWorkspace}/docs/privacy.md`,
+  `${recruiterWorkspace}/docs/codex-workflow.md`,
+  `${recruiterWorkspace}/docs/setup-mac.md`,
+  `${recruiterWorkspace}/docs/plan-workflow.md`,
+  `${recruiterWorkspace}/templates/plan.md`,
+  `${recruiterWorkspace}/templates/candidate-note.md`,
+  `${recruiterWorkspace}/templates/follow-up-plan.md`,
+  `${recruiterWorkspace}/templates/intake-notes.md`
 ];
 
-const requiredDirectories = ["agents", "docs", "templates", "plans/active", "plans/completed"];
+const requiredDirectories = [
+  "development",
+  "development/scripts",
+  recruiterWorkspace,
+  `${recruiterWorkspace}/agents`,
+  `${recruiterWorkspace}/docs`,
+  `${recruiterWorkspace}/templates`,
+  `${recruiterWorkspace}/plans/active`,
+  `${recruiterWorkspace}/plans/completed`
+];
 
 const forbiddenFiles = [
+  "START_HERE.md",
   "index.html",
   "vite.config.ts",
   "tsconfig.json",
@@ -28,6 +42,8 @@ const forbiddenFiles = [
   "vitest.setup.ts",
   "eslint.config.js"
 ];
+
+const forbiddenDirectories = ["agents", "docs", "plans", "scripts", "templates"];
 
 const expectedAgentSections = ["# ", "## Prompt", "## Best Input"];
 const expectedPlanTemplateSections = [
@@ -72,7 +88,16 @@ for (const filePath of forbiddenFiles) {
   }
 }
 
-const agentsDir = path.join(root, "agents");
+for (const directoryPath of forbiddenDirectories) {
+  try {
+    await readdir(path.join(root, directoryPath));
+    failures.push(`Old top-level workspace directory should not exist: ${directoryPath}`);
+  } catch {
+    // Expected.
+  }
+}
+
+const agentsDir = path.join(root, recruiterWorkspace, "agents");
 const agentFiles = (await readdir(agentsDir)).filter((fileName) => fileName.endsWith(".md"));
 
 if (agentFiles.length < 6) {
@@ -80,7 +105,7 @@ if (agentFiles.length < 6) {
 }
 
 for (const fileName of agentFiles) {
-  const filePath = `agents/${fileName}`;
+  const filePath = `${recruiterWorkspace}/agents/${fileName}`;
   const content = await readWorkspaceFile(filePath);
 
   for (const section of expectedAgentSections) {
@@ -101,14 +126,14 @@ for (const term of privacyTerms) {
   }
 }
 
-const planTemplate = await readWorkspaceFile("templates/plan.md");
+const planTemplate = await readWorkspaceFile(`${recruiterWorkspace}/templates/plan.md`);
 for (const section of expectedPlanTemplateSections) {
   if (!planTemplate.includes(section)) {
-    failures.push(`templates/plan.md is missing ${section}.`);
+    failures.push(`${recruiterWorkspace}/templates/plan.md is missing ${section}.`);
   }
 }
 
-const planWorkflow = await readWorkspaceFile("docs/plan-workflow.md");
+const planWorkflow = await readWorkspaceFile(`${recruiterWorkspace}/docs/plan-workflow.md`);
 for (const phrase of ["plans/active", "plans/completed", "best agent", "review and commit"]) {
   if (!planWorkflow.toLowerCase().includes(phrase)) {
     failures.push(`docs/plan-workflow.md should mention "${phrase}".`);
